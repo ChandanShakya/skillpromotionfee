@@ -1,0 +1,70 @@
+      <!-- ============ EXCEL BUILDER ============ -->
+      <!-- ============ STEP 1: EXCEL BUILDER ============ -->
+<section class="card builder" id="excel">
+        <h2 data-en="Step 1 · Create the Excel file here">चरण १ · Excel फाइल यहीँ बनाउनुहोस्</h2>
+        <p data-en="Add one row per buyer. Download gives a ready-to-upload <strong>.xlsx</strong> in the IRD sample format. Your data stays in your browser — nothing is uploaded anywhere.">
+          प्रत्येक क्रेताका लागि एउटा लाइन थप्नुहोस्। Download गर्दा IRD को नमुना ढाँचामै
+          अपलोड गर्न मिल्ने <strong>.xlsx</strong> फाइल बन्छ। तपाईंको विवरण ब्राउजरमै रहन्छ —
+          कतै अपलोड हुँदैन।
+        </p>
+
+        <ol class="flow">
+          <li data-en="<strong>Fill</strong> the yellow boxes (or load your Excel)">पहेँला बाकसहरू <strong>भर्नुहोस्</strong> (वा आफ्नो Excel load गर्नुहोस्)</li>
+          <li data-en="<strong>Check</strong> the total and 0.5% fee below">तल जम्मा र 0.5% शुल्क <strong>जाँच्नुहोस्</strong></li>
+          <li data-en="<strong>Download</strong> and upload it on the IRD portal (Step 3)"><strong>Download</strong> गरेर IRD पोर्टलमा अपलोड गर्नुहोस् (चरण ३)</li>
+        </ol>
+        <p class="legend"><span class="swatch fillable"></span> <span data-en="Yellow box = you fill here">पहेँलो बाकस = यहाँ तपाईंले भर्ने</span>
+          &nbsp; <span class="swatch readonly"></span> <span data-en="Grey box = automatic, do not type">खैरो बाकस = आफैँ हिसाब हुन्छ, टाइप नगर्ने</span></p>
+
+        <label class="month">
+          <span data-en="Month name (for the file name)">महिनाको नाम (फाइलको नामका लागि)</span>
+          <input id="monthName" type="text" list="bsMonths" placeholder="जस्तै: मंसिर" autocomplete="off" />
+          <datalist id="bsMonths"><option value="Baisakh"></option><option value="Jestha"></option><option value="Ashadh"></option><option value="Shrawan"></option><option value="Bhadra"></option><option value="Ashwin"></option><option value="Kartik"></option><option value="Mangsir"></option><option value="Poush"></option><option value="Magh"></option><option value="Falgun"></option><option value="Chaitra"></option></datalist>
+        </label>
+
+        <div class="table-wrap">
+          <table id="buyerTable">
+            <caption class="visually-hidden" data-en="Buyer list for the Excel file. Yellow boxes are fillable.">Excel फाइलका लागि क्रेता सूची। पहेँला बाकस भर्न मिल्ने हुन्।</caption>
+            <thead>
+              <tr>
+                <th scope="col">क्रेताको नाम *</th>
+                <th scope="col">स्थायी लेखा नं (उपलब्ध भएकोमा)</th>
+                <th scope="col">ठेगाना *</th>
+                <th scope="col">शुल्क लाग्ने मूल्य (रु.) *</th>
+                <th aria-hidden="true"></th>
+              </tr>
+            </thead>
+            <tbody id="buyerRows"></tbody>
+          </table>
+        </div>
+
+        <div class="builder-actions">
+          <button type="button" id="addRow" class="btn secondary" data-en="+ Add buyer">+ क्रेता थप्नुहोस्</button>
+          <label class="btn secondary file-btn">
+            <span data-en="📂 Load from Excel">📂 Excel बाट load गर्नुहोस्</span>
+            <input id="importFile" class="visually-hidden-input" type="file" accept=".xlsx,.csv" aria-label="Load Excel file / Excel फाइल load गर्नुहोस्" />
+          </label>
+          <button type="button" id="exampleRow" class="btn ghost" data-en="👀 See example">👀 उदाहरण हेर्नुहोस्</button>
+          <button type="button" id="clearRows" class="btn danger" data-en="🗑 Clear all">🗑 सबै मेट्नुहोस्</button>
+        </div>
+        <p class="small" data-en="Already have the Excel file? Load it here to check, edit and download again. .xlsx and .csv both work. Nothing leaves your browser.">
+          Excel फाइल पहिल्यै छ? यहाँ load गरेर जाँच्नुहोस्, सच्याउनुहोस् र फेरि download गर्नुहोस्।
+          .xlsx र .csv दुवै चल्छ। विवरण ब्राउजरबाहिर जाँदैन।
+        </p>
+
+        <div class="totals" aria-live="polite">
+          <div><small data-en="Buyers">क्रेता संख्या</small><strong id="rowCount">0</strong></div>
+          <div><small data-en="Total taxable value">कुल शुल्क लाग्ने मूल्य</small><strong id="totalValue">Rs 0.00</strong> <button type="button" id="copyTotal" class="copy-btn" data-en="📋 Copy">📋 कपी</button></div>
+          <div class="fee"><small data-en="Fee to pay (0.5%)">तिर्नुपर्ने शुल्क (0.5%)</small><strong id="totalFee">Rs 0.00</strong> <button type="button" id="copyFee" class="copy-btn" data-en="📋 Copy">📋 कपी</button></div>
+        </div>
+
+        <p id="builderMsg" class="msg" role="alert"></p>
+        <button type="button" id="downloadExcel" class="btn primary big" data-en="⬇ Download Excel (.xlsx)">⬇ Excel डाउनलोड गर्नुहोस् (.xlsx)</button>
+        <p class="small" data-en="Note the two totals above — the portal asks for the taxable value in Step 3 and the fee amount on the voucher in Step 2.">
+          माथिका दुई रकम नोट गर्नुहोस् — चरण ३ मा शुल्क लाग्ने मूल्य र चरण २ को भौचरमा शुल्क रकम चाहिन्छ।
+        </p>
+        <p class="small storage-note" data-en="💾 Your entries are saved only on this phone/computer — never sent anywhere. Use “Clear all” to delete them.">
+          💾 तपाईंको विवरण यही फोन/कम्प्युटरमै सुरक्षित रहन्छ — कतै पठाइँदैन। मेट्न “सबै मेट्नुहोस्” थिच्नुहोस्।
+        </p>
+        <p class="small" id="saveState" aria-live="polite"></p>
+      </section>

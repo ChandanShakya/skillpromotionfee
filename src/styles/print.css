@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Print: only the A4 checklist (#printSheet) is printed, on exactly one page.
+   Everything else is display:none so it adds no blank pages.
+   ========================================================================== */
+@media print {
+  @page { size: A4; margin: 10mm; }
+
+  .skip-link, .topnav, main > :not(#cheatsheet), footer,
+  #cheatsheet > :not(details), .sheet-details > summary { display: none !important; }
+
+  body { font-size: 11pt; }
+  .page, section.card { margin: 0; padding: 0; max-width: none; }
+
+  .sheet { border: none; border-radius: 0; padding: 0; margin: 0; max-width: none; font-size: 10.5pt; line-height: 1.4; break-inside: avoid; }
+  .sheet-head h3 { font-size: 17pt; }
+  .sheet-facts strong { font-size: 16pt; }
+  .sheet-steps li { padding: 7px 0; }
+  .sheet-box input { width: 8mm; height: 8mm; }
+  .sheet-text a { color: #000; font-size: 9.5pt; }
+  .sheet-blanks { margin-top: 12mm; gap: 12mm 8mm; }
+  .sheet, .sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

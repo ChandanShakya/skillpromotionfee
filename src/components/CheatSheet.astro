@@ -1,0 +1,85 @@
+---
+/**
+ * One-page A4 checklist. Same markup is the on-screen preview and the print layout
+ * (print rules in src/styles/print.css). Checkboxes share the saved state in
+ * scripts/todo.js, so steps already ticked on the page print ticked.
+ * Text is bilingual: Nepali inline, English in data-en (see scripts/i18n.js).
+ */
+const SITE = "skillpromotionfee.chandanshakya.com.np";
+
+const steps = [
+  { ne: "<b>Excel बनाउनुहोस्</b> — क्रेताको नाम, PAN (भएमा), ठेगाना, शुल्क लाग्ने मूल्य। जम्मा × 0.5% = शुल्क।",
+    en: "<b>Make the Excel</b> — buyer name, PAN (if any), address, taxable value. Total × 0.5% = fee.",
+    href: `https://${SITE}/#excel`, link: SITE },
+  { ne: "<b>भौचर तिर्नुहोस्</b> — General → TaxPayer Login → Payment Voucher → शीर्षक 11413 → शुल्क रकम।",
+    en: "<b>Pay the voucher</b> — General → TaxPayer Login → Payment Voucher → heading 11413 → fee amount.",
+    href: "https://taxpayerportal.ird.gov.np/taxpayer/app.html", link: "taxpayerportal.ird.gov.np" },
+  { ne: "<b>विवरण दर्ता</b> — Skill Promotion Fee Entry → Register → महिना + जम्मा मूल्य → Load Excel → Next।",
+    en: "<b>Register</b> — Skill Promotion Fee Entry → Register → month + total → Load Excel → Next.",
+    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "taxpayerportalb.ird.gov.np" },
+  { ne: "<b>भौचर थपेर Submit</b> — Add Voucher → Save → पछाडि गएर Submit। Submission No. तल लेख्नुहोस्।",
+    en: "<b>Add voucher, Submit</b> — Add Voucher → Save → go back → Submit. Write the Submission No. below.",
+    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "taxpayerportalb.ird.gov.np" },
+  { ne: "<b>प्रमाणीकरण</b> — Services → Submission Verification → Verify → <b>Verified सूचीमा</b> देखिएको जाँच्नुहोस्।",
+    en: "<b>Verify</b> — Services → Submission Verification → Verify → check it is in the <b>Verified list</b>.",
+    href: "https://taxpayerportalb.ird.gov.np/general/Verification", link: "taxpayerportalb.ird.gov.np/general/Verification" },
+  { ne: "<b>अभिलेख</b> — Preview + भौचर + Excel छापेर राख्नुहोस्। बिक्री नभए पनि शून्य विवरण पेश गर्नुहोस्।",
+    en: "<b>Keep records</b> — print Preview + voucher + Excel. File a nil return even with no sales." },
+];
+
+const blanks = [
+  ["महिना", "Month"], ["Submission No.", "Submission No."],
+  ["भौचर नं.", "Voucher no."], ["शुल्क रकम (रु.)", "Fee amount (Rs)"],
+];
+---
+<!-- ============ ONE-PAGE A4 CHECKLIST ============ -->
+<section class="card" id="cheatsheet" aria-labelledby="cheatsheet-title">
+  <h2 id="cheatsheet-title" data-en="One-page checklist (print on A4)">एक पृष्ठको Checklist (A4 मा छाप्नुहोस्)</h2>
+  <p class="small" data-en="Print it and keep it at the shop counter. Tick each step as you finish — ticks you made on this page print too." >
+    छापेर पसलको काउन्टरमा राख्नुहोस्। हरेक चरण सकिएपछि टिक लगाउनुहोस् — यो पृष्ठमा लगाएका टिक पनि छापिन्छ।
+  </p>
+
+  <div class="builder-actions">
+    <button type="button" id="printSheetBtn" class="btn primary" data-en="🖨 Print A4 checklist">🖨 A4 Checklist छाप्नुहोस्</button>
+  </div>
+
+  <details class="sheet-details" open>
+    <summary data-en="Show / hide preview">Preview देखाउनुहोस् / लुकाउनुहोस्</summary>
+
+    <article class="sheet" id="printSheet">
+      <header class="sheet-head">
+        <img src="/logo.svg" alt="" width="48" height="48" />
+        <div>
+          <h3 data-en="Skill Promotion Fee — monthly checklist">सिप प्रवर्द्धन शुल्क — मासिक Checklist</h3>
+          <p>{SITE}</p>
+        </div>
+      </header>
+
+      <div class="sheet-facts">
+        <div><strong>0.5%</strong><span data-en="fee rate">दर</span></div>
+        <div><strong>11413</strong><span data-en="revenue heading">राजस्व शीर्षक</span></div>
+        <div><strong data-en="25th">२५ गते</strong><span data-en="of next month">अर्को महिनाको</span></div>
+      </div>
+
+      <ol class="sheet-steps">
+        {steps.map((s, i) => (
+          <li data-step-item={i}>
+            <label class="sheet-box"><input type="checkbox" data-step={i} aria-label={`चरण ${i + 1}`} /></label>
+            <div class="sheet-text">
+              <span data-en={s.en} set:html={s.ne} />
+              {s.href && <a href={s.href} target="_blank" rel="noopener">{s.link}</a>}
+            </div>
+          </li>
+        ))}
+      </ol>
+
+      <p class="sheet-warn" data-en="<b>‘Verify successfully’ but not verified?</b> Do not pay or submit again. Log out, log in, and search the Verified list by Submission No.">
+        <b>“Verify successfully” देखायो तर प्रमाणित भएन?</b> फेरि नतिर्नुहोस्, फेरि पेश नगर्नुहोस्। लगआउट–लगइन गरेर Verified सूचीमा Submission No. ले खोज्नुहोस्।
+      </p>
+
+      <div class="sheet-blanks">
+        {blanks.map(([ne, en]) => <span><span data-en={en}>{ne}</span>:</span>)}
+      </div>
+    </article>
+  </details>
+</section>
