@@ -1,0 +1,983 @@
+---
+const title = "सिप प्रवर्द्धन शुल्क कसरी दाखिला र प्रमाणीकरण गर्ने | Skill Promotion Fee Guide Nepal";
+const description =
+  "सुनचाँदी पसलका लागि: Excel फाइल यहीँ बनाउनुहोस्, IRD भौचर तिर्नुहोस्, मासिक सिप प्रवर्द्धन शुल्क विवरण पेश गर्नुहोस् र प्रमाणीकरण गर्नुहोस्। Create the Excel file, pay, submit and verify the Skill Promotion Fee.";
+const updated = "December 2026";
+---
+
+<!doctype html>
+<html lang="ne">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="keywords" content="सिप प्रवर्द्धन शुल्क, skill promotion fee, skill promotion fee nepal, sip prabardhan shulka, IRD Nepal, taxpayer portal, सुनचाँदी पसल, gold shop tax Nepal, 11413, skill promotion fee excel, skill promotion fee verify, verify successfully but not verified" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://skillpromotionfee.chandanshakya.com.np/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Skill Promotion Fee Guide Nepal" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content="https://skillpromotionfee.chandanshakya.com.np/" />
+    <meta property="og:locale" content="ne_NP" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HowTo",
+          "name": "सिप प्रवर्द्धन शुल्क कसरी दाखिला र प्रमाणीकरण गर्ने (Skill Promotion Fee filing and verification in Nepal)",
+          "description": description,
+          "inLanguage": ["ne", "en"],
+          "totalTime": "PT30M",
+          "step": [
+            { "@type": "HowToStep", "position": 1, "name": "Excel फाइल तयार गर्नुहोस्", "text": "क्रेताको नाम, स्थायी लेखा नं, ठेगाना र शुल्क लाग्ने मूल्यसहित Excel फाइल बनाउनुहोस्।" },
+            { "@type": "HowToStep", "position": 2, "name": "भौचर तिर्नुहोस्", "text": "पुरानो Taxpayer Portal मा Payment Voucher बाट शीर्षक 11413 मा 0.5% शुल्क तिर्नुहोस्।" },
+            { "@type": "HowToStep", "position": 3, "name": "मासिक विवरण दर्ता गर्नुहोस्", "text": "नयाँ पोर्टलमा Skill Promotion Fee Entry दर्ता गरी Excel load गर्नुहोस्।" },
+            { "@type": "HowToStep", "position": 4, "name": "भौचर थपेर Submit गर्नुहोस्", "text": "तिरेको भौचर थप्नुहोस्, Save गर्नुहोस्, त्यसपछि Submit गरी Submission No. नोट गर्नुहोस्।" },
+            { "@type": "HowToStep", "position": 5, "name": "प्रमाणीकरण गर्नुहोस्", "text": "Submission Verification मा Verify गरी विवरण Verified सूचीमा देखिएको निश्चित गर्नुहोस्।" },
+            { "@type": "HowToStep", "position": 6, "name": "अभिलेख राख्नुहोस्", "text": "Preview, भौचर र Excel फाइल छापेर वा PDF मा राख्नुहोस्।" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "सिप प्रवर्द्धन शुल्क कति प्रतिशत लाग्छ?", "acceptedAnswer": { "@type": "Answer", "text": "शुल्क लाग्ने मूल्यको 0.5% लाग्छ। राजस्व शीर्षक 11413 हो।" } },
+            { "@type": "Question", "name": "सिप प्रवर्द्धन शुल्क कहिलेसम्म दाखिला गर्नुपर्छ?", "acceptedAnswer": { "@type": "Answer", "text": "हरेक महिनाको विवरण अर्को महिनाको 25 गतेभित्र दाखिला गर्नुपर्छ। ढिला भए थप शुल्क र ब्याज लाग्न सक्छ।" } },
+            { "@type": "Question", "name": "Verify successfully देखायो तर प्रमाणित भएन भने के गर्ने?", "acceptedAnswer": { "@type": "Answer", "text": "फेरि नतिर्नुहोस् र दोस्रो विवरण नपेश गर्नुहोस्। लगआउट गरेर फेरि लगइन गर्नुहोस् र Verified सूचीमा Submission No. ले खोज्नुहोस्। त्यहाँ देखिए दाखिला पूरा भएको हो।" } },
+            { "@type": "Question", "name": "Skill Promotion Fee को Excel फाइल कसरी बनाउने?", "acceptedAnswer": { "@type": "Answer", "text": "यसै पृष्ठको builder मा क्रेताको नाम, स्थायी लेखा नं (भएमा), ठेगाना र शुल्क लाग्ने मूल्य भरेर IRD नमुना ढाँचाको .xlsx download गर्न सकिन्छ। विवरण device मा मात्र रहन्छ।" } }
+          ]
+        }
+      ]
+    })} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-en="Skip to main content">मुख्य सामग्रीमा जानुहोस्</a>
+    <nav class="topnav" aria-label="Page navigation / पृष्ठ नेभिगेसन">
+      <a class="brand" href="#main" data-en="Skill Promotion Fee">सिप प्रवर्द्धन शुल्क</a>
+      <div class="nav-links">
+        <a href="#excel">Excel</a>
+        <a href="#steps" data-en="Steps">चरणहरू</a>
+        <a href="#verify-fix" data-en="Verify fix">प्रमाणीकरण समस्या</a>
+      </div>
+      <div class="nav-actions">
+        <span class="todo-progress" aria-live="polite">✓ <span id="navDone">0</span>/6</span>
+        <button type="button" id="resetTodo" data-en="Clear ticks">टिक मेट्नुहोस्</button>
+        <button type="button" id="navClearData" data-en="Clear Excel data">Excel विवरण मेट्नुहोस्</button>
+      </div>
+      <span class="lang-group" role="group" aria-label="Language / भाषा">
+        <button type="button" id="langNe" class="active" aria-pressed="true">नेपाली</button>
+        <button type="button" id="langEn" aria-pressed="false">English</button>
+      </span>
+    </nav>
+
+    <main class="page" id="main" tabindex="-1">
+      <header class="hero">
+        <p class="eyebrow" data-en="IRD Nepal · Monthly filing guide">आन्तरिक राजस्व विभाग · मासिक दाखिला मार्गदर्शन</p>
+        <p class="free-badge" data-en="✓ Completely free · No sign-up · Works on mobile">✓ पूर्ण रूपमा निःशुल्क · लगइन चाहिँदैन · मोबाइलमै चल्छ</p>
+        <h1><span data-en="Skill Promotion Fee">सिप प्रवर्द्धन शुल्क</span><br /><span class="alt" data-en="सिप प्रवर्द्धन शुल्क">Skill Promotion Fee</span></h1>
+        <p class="lede" data-en="For gold, silver and jewellery sellers. Create the Excel file here, pay the voucher, submit, then <strong>verify</strong>. Filing is finished only when the entry appears in the <strong>Verified</strong> list.">
+          सुन, चाँदी तथा गरगहना विक्रेताका लागि। Excel फाइल यहीँ बनाउनुहोस्, भौचर तिर्नुहोस्,
+          विवरण पेश गर्नुहोस् र अन्तमा <strong>प्रमाणीकरण (Verify)</strong> गर्नुहोस्।
+          विवरण <strong>Verified</strong> सूचीमा देखिएपछि मात्र दाखिला पूरा हुन्छ।
+        </p>
+        <div class="facts">
+          <div><strong>0.5%</strong><small data-en="of taxable sale value">शुल्क लाग्ने मूल्यको</small></div>
+          <div><strong data-en="By the 25th">२५ गतेभित्र</strong><small data-en="of the following month">अर्को महिनाको</small></div>
+          <div><strong data-en="6 steps">६ चरण</strong><small data-en="Excel → pay → submit → verify">Excel → भुक्तानी → पेश → प्रमाणीकरण</small></div>
+        </div>
+        <nav class="jump" aria-label="Guide sections / मार्गदर्शन खण्डहरू">
+          <a href="#excel" data-en="Create Excel">Excel बनाउनुहोस्</a>
+          <a href="#steps" data-en="Steps">चरणहरू</a>
+          <a href="#verify-fix" data-en="Verify not working?">प्रमाणीकरण भएन?</a>
+          <a href="#mistakes" data-en="Common mistakes">सामान्य गल्तीहरू</a>
+        </nav>
+      </header>
+
+      <!-- ============ EXCEL BUILDER ============ -->
+      <section class="card builder" id="excel">
+        <h2 data-en="1 · Create the Excel file here">१ · Excel फाइल यहीँ बनाउनुहोस्</h2>
+        <p data-en="Add one row per buyer. Download gives a ready-to-upload <strong>.xlsx</strong> in the IRD sample format. Your data stays in your browser — nothing is uploaded anywhere.">
+          प्रत्येक क्रेताका लागि एउटा लाइन थप्नुहोस्। Download गर्दा IRD को नमुना ढाँचामै
+          अपलोड गर्न मिल्ने <strong>.xlsx</strong> फाइल बन्छ। तपाईंको विवरण ब्राउजरमै रहन्छ —
+          कतै अपलोड हुँदैन।
+        </p>
+
+        <ol class="flow">
+          <li data-en="<strong>Fill</strong> the yellow boxes (or load your Excel)">पहेँला बाकसहरू <strong>भर्नुहोस्</strong> (वा आफ्नो Excel load गर्नुहोस्)</li>
+          <li data-en="<strong>Check</strong> the total and 0.5% fee below">तल जम्मा र 0.5% शुल्क <strong>जाँच्नुहोस्</strong></li>
+          <li data-en="<strong>Download</strong> and upload it on the IRD portal (Step 3)"><strong>Download</strong> गरेर IRD पोर्टलमा अपलोड गर्नुहोस् (चरण ३)</li>
+        </ol>
+        <p class="legend"><span class="swatch fillable"></span> <span data-en="Yellow box = you fill here">पहेँलो बाकस = यहाँ तपाईंले भर्ने</span>
+          &nbsp; <span class="swatch readonly"></span> <span data-en="Grey box = automatic, do not type">खैरो बाकस = आफैँ हिसाब हुन्छ, टाइप नगर्ने</span></p>
+
+        <label class="month">
+          <span data-en="Month name (for the file name)">महिनाको नाम (फाइलको नामका लागि)</span>
+          <input id="monthName" type="text" placeholder="Shrawan" autocomplete="off" />
+        </label>
+
+        <div class="table-wrap">
+          <table id="buyerTable">
+            <caption class="visually-hidden" data-en="Buyer list for the Excel file. Yellow boxes are fillable.">Excel फाइलका लागि क्रेता सूची। पहेँला बाकस भर्न मिल्ने हुन्।</caption>
+            <thead>
+              <tr>
+                <th scope="col">क्रेताको नाम *</th>
+                <th scope="col">स्थायी लेखा नं (उपलब्ध भएकोमा)</th>
+                <th scope="col">ठेगाना *</th>
+                <th scope="col">शुल्क लाग्ने मूल्य (रु.) *</th>
+                <th scope="col"><span class="visually-hidden" data-en="Remove row">लाइन हटाउनुहोस्</span></th>
+              </tr>
+            </thead>
+            <tbody id="buyerRows"></tbody>
+          </table>
+        </div>
+
+        <div class="builder-actions">
+          <button type="button" id="addRow" class="btn secondary" data-en="+ Add buyer">+ क्रेता थप्नुहोस्</button>
+          <label class="btn secondary file-btn">
+            <span data-en="📂 Load from Excel">📂 Excel बाट load गर्नुहोस्</span>
+            <input id="importFile" class="visually-hidden-input" type="file" accept=".xlsx,.csv" aria-label="Load Excel file / Excel फाइल load गर्नुहोस्" />
+          </label>
+          <button type="button" id="clearRows" class="btn danger" data-en="🗑 Clear all">🗑 सबै मेट्नुहोस्</button>
+        </div>
+        <p class="small" data-en="Already have the Excel file? Load it here to check, edit and download again. .xlsx and .csv both work. Nothing leaves your browser.">
+          Excel फाइल पहिल्यै छ? यहाँ load गरेर जाँच्नुहोस्, सच्याउनुहोस् र फेरि download गर्नुहोस्।
+          .xlsx र .csv दुवै चल्छ। विवरण ब्राउजरबाहिर जाँदैन।
+        </p>
+
+        <div class="totals" aria-live="polite">
+          <div><small data-en="Buyers">क्रेता सङ्ख्या</small><strong id="rowCount">0</strong></div>
+          <div><small data-en="Total taxable value">कुल शुल्क लाग्ने मूल्य</small><strong id="totalValue">Rs 0.00</strong></div>
+          <div class="fee"><small data-en="Fee to pay (0.5%)">तिर्नुपर्ने शुल्क (0.5%)</small><strong id="totalFee">Rs 0.00</strong></div>
+        </div>
+
+        <p id="builderMsg" class="msg" role="alert"></p>
+        <button type="button" id="downloadExcel" class="btn primary big" data-en="⬇ Download Excel (.xlsx)">⬇ Excel डाउनलोड गर्नुहोस् (.xlsx)</button>
+        <p class="small" data-en="Note the two totals above — the portal asks for the taxable value in Step 3 and the fee amount on the voucher in Step 2.">
+          माथिका दुई रकम नोट गर्नुहोस् — चरण ३ मा शुल्क लाग्ने मूल्य र चरण २ को भौचरमा शुल्क रकम चाहिन्छ।
+        </p>
+        <p class="small storage-note" data-en="💾 Your entries, ticks and language are saved only on this device (browser storage) — never sent to any server. This page works as a static Cloudflare Pages site. Use Clear to delete saved data from this device.">
+          💾 तपाईंका विवरण, टिक र भाषा यही device मा मात्र सुरक्षित हुन्छ (browser storage) — कुनै server मा पठाइँदैन।
+          यो पृष्ठ static Cloudflare Pages site का रूपमा चल्छ। Device बाट विवरण मेट्न Clear प्रयोग गर्नुहोस्।
+        </p>
+        <p class="small" id="saveState" aria-live="polite"></p>
+      </section>
+
+      <!-- ============ STEPS ============ -->
+      <section id="steps">
+        <div class="section-head">
+          <h2 data-en="The 6 steps">६ चरणहरू</h2>
+          <p><span id="doneCount">0</span>/6 <span data-en="done — tick each step as you finish it.">पूरा — सकिएका चरणमा टिक लगाउनुहोस्।</span></p>
+        </div>
+
+        <div class="todo-box">
+          <div class="todo-head">
+            <h3 data-en="To-do checklist">गर्नुपर्ने सूची (To-do)</h3>
+            <button type="button" id="resetTodo2" class="btn ghost small-btn" data-en="Clear all ticks">सबै टिक मेट्नुहोस्</button>
+          </div>
+          <ol class="todo-list">
+            <li><label><input type="checkbox" class="todo" data-step="0" /> <a href="#excel" data-en="Create the Excel file (buyer list)">Excel फाइल बनाउनुहोस् (क्रेता सूची)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="1" /> <a href="#steps" data-en="Pay the voucher (Skill Promotion Fee, 11413)">भौचर तिर्नुहोस् (सिप प्रवर्द्धन शुल्क, 11413)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="2" /> <a href="#steps" data-en="Register entry + load Excel on new portal">नयाँ पोर्टलमा विवरण दर्ता + Excel load गर्नुहोस्</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="3" /> <a href="#steps" data-en="Add voucher → Save → Submit (note Submission No.)">भौचर थप्नुहोस् → Save → Submit (Submission No. नोट गर्नुहोस्)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="4" /> <a href="#steps" data-en="Verify, then confirm in the Verified list">प्रमाणीकरण गर्नुहोस्, Verified सूचीमा निश्चित गर्नुहोस्</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="5" /> <a href="#steps" data-en="Print/save preview + voucher + Excel">Preview + भौचर + Excel छाप्नुहोस्/राख्नुहोस्</a></label></li>
+          </ol>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 1 done">चरण १ पूरा भयो</span></label>
+            <h3 data-en="Prepare the Excel file">Excel फाइल तयार गर्नुहोस्</h3>
+            <p data-en="Use the builder above, or fill the IRD sample file. Columns must stay exactly: buyer name, PAN (if available), address, taxable value.">
+              माथिको builder प्रयोग गर्नुहोस्, वा IRD को नमुना फाइल भर्नुहोस्। स्तम्भहरू यस्तै हुनुपर्छ:
+              क्रेताको नाम, स्थायी लेखा नं (उपलब्ध भएकोमा), ठेगाना, शुल्क लाग्ने मूल्य।
+            </p>
+            <ul>
+              <li data-en="The last column's total is your <strong>taxable value</strong>; fee = total × 0.5%.">अन्तिम स्तम्भको जम्मा नै <strong>शुल्क लाग्ने मूल्य</strong> हो; शुल्क = जम्मा × 0.5%।</li>
+              <li data-en="Do not rename or reorder the column headers.">स्तम्भका शीर्षक नफेर्नुहोस्, क्रम पनि नबदल्नुहोस्।</li>
+            </ul>
+          </li>
+
+          <li class="step">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 2 done">चरण २ पूरा भयो</span></label>
+            <h3 data-en="Pay the voucher first">पहिले भौचर तिर्नुहोस्</h3>
+            <p data-en="Go to the <a href='https://taxpayerportal.ird.gov.np/taxpayer/app.html' target='_blank' rel='noopener'>old Taxpayer Portal</a> → <strong>General → TaxPayer Login</strong> → <strong>Payment Voucher</strong>.">
+              <a href="https://taxpayerportal.ird.gov.np/taxpayer/app.html" target="_blank" rel="noopener">पुरानो Taxpayer Portal</a>
+              मा जानुहोस् → <strong>General → TaxPayer Login</strong> → <strong>Payment Voucher</strong>।
+            </p>
+            <ul>
+              <li data-en="Select your bank.">आफ्नो बैंक छान्नुहोस्।</li>
+              <li data-en="<strong>Tax Type</strong>, <strong>Tax Header</strong> and <strong>For</strong> — all three: <strong>Skill Promotion Fee</strong> (heading 11413)."><strong>Tax Type</strong>, <strong>Tax Header</strong> र <strong>For</strong> — तीनैमा <strong>Skill Promotion Fee</strong> (शीर्षक 11413)।</li>
+              <li data-en="Amount = the 0.5% fee. Generate the voucher and pay it.">रकम = 0.5% शुल्क। भौचर बनाएर भुक्तानी गर्नुहोस्।</li>
+              <li data-en="Save the paid voucher — you need its <strong>number, date, bank and amount</strong> in Step 4.">तिरेको भौचर सुरक्षित राख्नुहोस् — चरण ४ मा त्यसको <strong>नम्बर, मिति, बैंक र रकम</strong> चाहिन्छ।</li>
+            </ul>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step2-login.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step2-login.jpg" alt="पुरानो पोर्टल लगइन स्क्रिन" data-en-alt="Old portal login screen" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 1: General → Taxpayer Login — enter PAN, username, password and captcha, then Login. (Tap image to enlarge)">वास्तविक स्क्रिनसट १: General → Taxpayer Login मा PAN, प्रयोगकर्ता नाम, पासवर्ड र captcha हालेर Login गर्नुहोस्। (ठूलो हेर्न तस्बिर थिच्नुहोस्)</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step2-payment-voucher-link.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step2-payment-voucher-link.jpg" alt="Payment Voucher लिङ्क" data-en-alt="Payment Voucher link" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 2: after login, click Payment Voucher among the red links.">वास्तविक स्क्रिनसट २: लगइनपछि रातो लिङ्कहरूमध्ये Payment Voucher थिच्नुहोस्।</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step2-make-payment.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step2-make-payment.jpg" alt="भुक्तानी भौचर फाराम" data-en-alt="Payment voucher form" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 3: select bank, tax type Other Fee, revenue heading 11413 (Skill Promotion Fee), purpose Skill Promotion Fee, enter amount, then GENERATE TRANSACTION CODE. Private details hidden.">वास्तविक स्क्रिनसट ३: बैंक छान्नुहोस्, करको प्रकार अन्य शुल्क, राजस्व शीर्षक 11413 (सिप प्रवर्द्धन शुल्क), बापत सिप प्रवर्द्धन शुल्क, रकम हालेर GENERATE TRANSACTION CODE थिच्नुहोस्। निजी विवरण लुकाइएको छ।</figcaption>
+            </figure>
+            <p class="warn" data-en="Pay before submitting. The entry form asks for the paid voucher details.">पेश गर्नुअघि तिर्नुहोस्। विवरण फाराममा तिरेको भौचरको विवरण मागिन्छ।</p>
+          </li>
+
+          <li class="step">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 3 done">चरण ३ पूरा भयो</span></label>
+            <h3 data-en="Register the monthly entry">मासिक विवरण दर्ता गर्नुहोस्</h3>
+            <p data-en="Open the <a href='https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main' target='_blank' rel='noopener'>Skill Promotion Fee entry page</a> on the new portal and click <strong>Register</strong>.">
+              नयाँ पोर्टलको
+              <a href="https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main" target="_blank" rel="noopener">Skill Promotion Fee विवरण पृष्ठ</a>
+              खोल्नुहोस् र <strong>Register</strong> थिच्नुहोस्।
+            </p>
+            <ul>
+              <li data-en="Select the fiscal year and the month you are filing for.">आर्थिक वर्ष र दाखिला गर्ने महिना छान्नुहोस्।</li>
+              <li data-en="Enter the total <strong>taxable value</strong>. The portal calculates the 0.5% fee.">कुल <strong>शुल्क लाग्ने मूल्य</strong> हाल्नुहोस्। पोर्टलले 0.5% शुल्क आफैँ हिसाब गर्छ।</li>
+              <li data-en="Load your Excel file, then click <strong>Next</strong>.">Excel फाइल load गर्नुहोस्, त्यसपछि <strong>Next</strong> थिच्नुहोस्।</li>
+              <li data-en="Check the buyer rows and total on screen match your Excel.">स्क्रिनमा देखिएका क्रेता र जम्मा रकम Excel सँग मिलेको जाँच्नुहोस्।</li>
+            </ul>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step3-register.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step3-register.jpg" alt="सब्मिशन नम्बर लिने फाराम" data-en-alt="Submission number registration form" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 4: left menu Skill Promotion Fee → Skill Promotion Fee Entry. Fill the form and click Register. Private details blacked out — enter your own.">वास्तविक स्क्रिनसट ४: बायाँ मेनुमा Skill Promotion Fee → Skill Promotion Fee Entry। फाराम भरेर Register थिच्नुहोस्। निजी विवरण कालोले लुकाइएको छ — तपाईंले आफ्नै विवरण भर्नुहोस्।</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step3-load-excel.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step3-load-excel.jpg" alt="शुल्क गणना र Load Excel File बटन" data-en-alt="Fee calculation and Load Excel File button" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 5: enter the taxable value (0.5% rate shows automatically), then upload the Excel with Load Excel File.">वास्तविक स्क्रिनसट ५: शुल्क लाग्ने मूल्य हाल्नुहोस् (दर 0.5% आफैँ देखिन्छ), त्यसपछि Load Excel File बाट Excel अपलोड गर्नुहोस्।</figcaption>
+            </figure>
+
+          </li>
+
+          <li class="step">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 4 done">चरण ४ पूरा भयो</span></label>
+            <h3 data-en="Add the voucher, save, submit">भौचर थप्नुहोस्, Save र Submit गर्नुहोस्</h3>
+            <ul>
+              <li data-en="Fill voucher details: title <strong>11413</strong>, voucher number, type <strong>Bank</strong>, payment date, bank, amount.">भौचर विवरण भर्नुहोस्: शीर्षक <strong>11413</strong>, भौचर नम्बर, प्रकार <strong>Bank</strong>, भुक्तानी मिति, बैंक, रकम।</li>
+              <li data-en="Click <strong>Add Voucher</strong> and confirm the voucher row appears."><strong>Add Voucher</strong> थिच्नुहोस् र भौचरको लाइन देखिएको निश्चित गर्नुहोस्।</li>
+              <li data-en="Click <strong>Save</strong>, go back one page, then click <strong>Submit</strong>."><strong>Save</strong> थिच्नुहोस्, एक पृष्ठ पछाडि जानुहोस्, त्यसपछि <strong>Submit</strong> थिच्नुहोस्।</li>
+              <li data-en="Note the <strong>Submission No.</strong> — needed for verification and later searches."><strong>Submission No.</strong> नोट गर्नुहोस् — प्रमाणीकरण र पछि खोज्न चाहिन्छ।</li>
+            </ul>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step4-add-voucher.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step4-add-voucher.jpg" alt="भौचर विवरण थप्ने स्क्रिन" data-en-alt="Add voucher screen" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 6: fill voucher number, type Bank, date, bank and amount, click Add Voucher, then Save. Voucher number hidden.">वास्तविक स्क्रिनसट ६: भौचर नम्बर, प्रकार Bank, दाखिला मिति, बैंक र रकम भरेर Add Voucher थिच्नुहोस्, त्यसपछि Save। भौचर नम्बर लुकाइएको छ।</figcaption>
+            </figure>
+            <p class="warn" data-en="Submitted is not finished. Without Step 5, the filing is not verified.">Submit मात्रले पुग्दैन। चरण ५ बिना दाखिला प्रमाणित हुँदैन।</p>
+          </li>
+
+          <li class="step highlight">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 5 done">चरण ५ पूरा भयो</span></label>
+            <h3 data-en="Verify the submission">विवरण प्रमाणीकरण गर्नुहोस्</h3>
+            <p data-en="Log in to the <a href='https://taxpayerportalb.ird.gov.np/' target='_blank' rel='noopener'>new Taxpayer Portal</a>, then <strong>Services → Submission Verification</strong> (direct: <a href='https://taxpayerportalb.ird.gov.np/general/Verification' target='_blank' rel='noopener'>Verification page</a>).">
+              <a href="https://taxpayerportalb.ird.gov.np/" target="_blank" rel="noopener">नयाँ Taxpayer Portal</a>
+              मा लगइन गर्नुहोस्, त्यसपछि <strong>Services → Submission Verification</strong>
+              (सिधा लिङ्क: <a href="https://taxpayerportalb.ird.gov.np/general/Verification" target="_blank" rel="noopener">Verification पृष्ठ</a>)।
+            </p>
+            <ul>
+              <li data-en="Module: <strong>Skill Promotion Fee</strong>. Status: <strong>Unverified</strong>. Search by Submission No.">Module: <strong>Skill Promotion Fee</strong>। Status: <strong>Unverified</strong>। Submission No. ले खोज्नुहोस्।</li>
+              <li data-en="<strong>Preview</strong> the entry — check month, taxable value, fee and voucher.">विवरण <strong>Preview</strong> गर्नुहोस् — महिना, शुल्क लाग्ने मूल्य, शुल्क र भौचर जाँच्नुहोस्।</li>
+              <li data-en="Click <strong>Verify</strong>."><strong>Verify</strong> थिच्नुहोस्।</li>
+              <li data-en="Search again with Status: <strong>Verified</strong>. The entry must appear there. That list — not the success popup — is the proof.">फेरि Status: <strong>Verified</strong> राखेर खोज्नुहोस्। विवरण त्यहाँ देखिनैपर्छ। सफलताको popup होइन, त्यही सूची नै प्रमाण हो।</li>
+            </ul>
+            <figure class="shot">
+              <a href="/images/skill-promotion-fee/step5-verify.jpg" target="_blank" rel="noopener" aria-label="Screenshot ठूलो हेर्नुहोस् / Open screenshot larger"><img src="/images/skill-promotion-fee/step5-verify.jpg" alt="Tax Payer Verification स्क्रिन" data-en-alt="Tax Payer Verification screen" loading="lazy" /></a>
+              <figcaption data-en="Real screenshot 7: Services → Submission Verification. Module: Skill Promotion Fee, enter Submission No., Preview, then Verify. You can also search by Status with List on the right. Submission No. hidden.">वास्तविक स्क्रिनसट ७: Services → Submission Verification। Module मा Skill Promotion Fee, Submission No. हालेर Preview, त्यसपछि Verify। दायाँ Status छानेर List बाट पनि खोज्न सकिन्छ। Submission No. लुकाइएको छ।</figcaption>
+            </figure>
+
+          </li>
+
+          <li class="step">
+            <label class="check"><input type="checkbox" class="done" /><span data-en="Step 6 done">चरण ६ पूरा भयो</span></label>
+            <h3 data-en="Print and keep records">छाप्नुहोस् र अभिलेख राख्नुहोस्</h3>
+            <ul>
+              <li data-en="Open the verified entry's preview and print / save as PDF.">प्रमाणित विवरणको preview खोलेर छाप्नुहोस् / PDF सुरक्षित गर्नुहोस्।</li>
+              <li data-en="Keep it with the paid voucher and that month's Excel file.">त्यसलाई तिरेको भौचर र सो महिनाको Excel फाइलसँगै राख्नुहोस्।</li>
+              <li data-en="Repeat monthly, by the <strong>25th of the following month</strong>. Late filing/deposit attracts extra charges and interest.">हरेक महिना, <strong>अर्को महिनाको २५ गतेभित्र</strong> दोहोर्‍याउनुहोस्। ढिला भए थप शुल्क र ब्याज लाग्छ।</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============ TROUBLESHOOTING ============ -->
+      <section class="card fix" id="verify-fix">
+        <p class="eyebrow" data-en="Troubleshooting">समस्या समाधान</p>
+        <h2 data-en="‘Verify successfully’ — but still unverified?">“Verify successfully” देखायो, तर प्रमाणित भएन?</h2>
+        <p data-en="Known portal glitch: the success message appears, but the entry stays in the Unverified list. Do <strong>not</strong> pay again and do <strong>not</strong> submit a second entry. Try, in order:">
+          यो पोर्टलको चिनिएको समस्या हो: सफलताको सन्देश देखिन्छ, तर विवरण Unverified
+          सूचीमै रहन्छ। फेरि <strong>नतिर्नुहोस्</strong> र दोस्रो विवरण पनि <strong>नपेश गर्नुहोस्</strong>।
+          क्रमैसँग यी प्रयास गर्नुहोस्:
+        </p>
+        <ol>
+          <li data-en="<strong>Log out and log back in.</strong> Refresh alone is often not enough; the list can be stale."><strong>लगआउट गरेर फेरि लगइन गर्नुहोस्।</strong> Refresh मात्रले प्रायः पुग्दैन; सूची पुरानो देखिन सक्छ।</li>
+          <li data-en="<strong>Search the Verified list</strong> by Submission No. If it is there, you are done — even if it also shows under Unverified."><strong>Verified सूचीमा</strong> Submission No. ले खोज्नुहोस्। त्यहाँ छ भने काम सकियो — Unverified मा पनि देखिए तापनि।</li>
+          <li data-en="<strong>Check for duplicates.</strong> Compare Submission Numbers in both lists. Same number = display bug. Different numbers = submitted twice; verify only the correct one."><strong>दोहोरो विवरण जाँच्नुहोस्।</strong> दुवै सूचीका Submission No. तुलना गर्नुहोस्। एउटै नम्बर = देखाउने समस्या। फरक नम्बर = दुईपटक पेश भएको; सही एउटालाई मात्र प्रमाणीकरण गर्नुहोस्।</li>
+          <li data-en="<strong>Try another browser</strong> (Chrome/Firefox) or incognito/private window, then verify once there."><strong>अर्को ब्राउजर</strong> (Chrome/Firefox) वा incognito/private window मा एकपटक प्रमाणीकरण गर्नुहोस्।</li>
+          <li data-en="<strong>Wait and retry later</strong> on error <strong>500</strong> or <strong>504</strong> — that is the IRD server failing, not your data.">त्रुटि <strong>500</strong> वा <strong>504</strong> आए <strong>केही बेरपछि फेरि प्रयास गर्नुहोस्</strong> — त्यो IRD सर्भरको समस्या हो, तपाईंको विवरणको होइन।</li>
+          <li data-en="Still stuck? Screenshot the success message and both lists, and contact your <strong>Inland Revenue Office</strong> with the Submission No. and voucher number.">तैपनि भएन भने सफलताको सन्देश र दुवै सूचीको screenshot लिएर Submission No. र भौचर नम्बरसहित आफ्नो <strong>आन्तरिक राजस्व कार्यालय</strong>मा सम्पर्क गर्नुहोस्।</li>
+        </ol>
+      </section>
+
+      <section class="card" id="mistakes">
+        <h2 data-en="Common mistakes">सामान्य गल्तीहरू</h2>
+        <ul class="mistakes">
+          <li data-en="<strong>Stopping at Submit.</strong> Always finish with verification (Step 5)."><strong>Submit मै रोकिनु।</strong> सधैँ प्रमाणीकरण (चरण ५) सम्म पूरा गर्नुहोस्।</li>
+          <li data-en="<strong>Wrong month.</strong> File the sales month, not the month you are sitting in."><strong>गलत महिना।</strong> बिक्री भएको महिनाको विवरण दिनुहोस्, अहिलेको महिनाको होइन।</li>
+          <li data-en="<strong>Excel total ≠ entered total.</strong> Typed taxable value must equal the Excel column total."><strong>Excel जम्मा ≠ हालेको जम्मा।</strong> टाइप गरेको शुल्क लाग्ने मूल्य Excel को जम्मासँग बराबर हुनुपर्छ।</li>
+          <li data-en="<strong>Voucher amount ≠ fee.</strong> Paid voucher must match the calculated 0.5% fee."><strong>भौचर रकम ≠ शुल्क।</strong> तिरेको भौचर हिसाब गरिएको 0.5% शुल्कसँग मिल्नुपर्छ।</li>
+          <li data-en="<strong>Edited Excel headers.</strong> Keep the sample columns exactly."><strong>Excel शीर्षक फेर्नु।</strong> नमुना स्तम्भहरू यस्तै राख्नुहोस्।</li>
+          <li data-en="<strong>Trusting the popup.</strong> Only the Verified list proves it worked."><strong>Popup मा भर पर्नु।</strong> Verified सूचीले मात्र प्रमाणित भएको देखाउँछ।</li>
+          <li data-en="<strong>Sharing login details.</strong> Never post your password or customer list publicly."><strong>लगइन विवरण बाँड्नु।</strong> पासवर्ड वा ग्राहक सूची सार्वजनिक रूपमा कहिल्यै नराख्नुहोस्।</li>
+        </ul>
+      </section>
+
+
+      <section class="card" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" data-en="Frequently asked questions">धेरै सोधिने प्रश्नहरू</h2>
+        <h3 data-en="How much is the Skill Promotion Fee?">सिप प्रवर्द्धन शुल्क कति प्रतिशत लाग्छ?</h3>
+        <p data-en="0.5% of the taxable sale value. Revenue heading 11413.">शुल्क लाग्ने मूल्यको <strong>0.5%</strong> लाग्छ। राजस्व शीर्षक <strong>11413</strong> हो।</p>
+        <h3 data-en="What is the monthly deadline?">कहिलेसम्म दाखिला गर्नुपर्छ?</h3>
+        <p data-en="By the 25th of the following month. Late filing can attract additional charges and interest.">हरेक महिनाको विवरण <strong>अर्को महिनाको २५ गतेभित्र</strong> दाखिला गर्नुपर्छ। ढिला भए थप शुल्क र ब्याज लाग्न सक्छ।</p>
+        <h3 data-en="It says “Verify successfully” but is not verified. What now?">“Verify successfully” देखायो तर प्रमाणित भएन भने के गर्ने?</h3>
+        <p data-en="Do not pay again or submit a duplicate. Log out, log back in, and search the Verified list by Submission No. If it is there, filing is complete. See the fix section above.">फेरि नतिर्नुहोस् र दोस्रो विवरण नपेश गर्नुहोस्। लगआउट गरेर फेरि लगइन गर्नुहोस् र <strong>Verified सूचीमा</strong> Submission No. ले खोज्नुहोस्। त्यहाँ देखिए दाखिला पूरा भएको हो। माथिको समाधान खण्ड हेर्नुहोस्।</p>
+        <h3 data-en="How do I make the Excel file?">Excel फाइल कसरी बनाउने?</h3>
+        <p data-en="Use the builder on this page: buyer name, PAN if available, address and taxable value, then download the IRD-format .xlsx. Your data stays on your device.">यसै पृष्ठको builder मा क्रेताको नाम, स्थायी लेखा नं (भएमा), ठेगाना र शुल्क लाग्ने मूल्य भरेर IRD नमुना ढाँचाको <strong>.xlsx</strong> download गर्नुहोस्। विवरण तपाईंको device मा मात्र रहन्छ।</p>
+      </section>
+      <footer>
+        <p>
+          <span data-en="Official links:">आधिकारिक लिङ्कहरू:</span>
+          <a href="https://ird.gov.np/" target="_blank" rel="noopener">ird.gov.np</a> ·
+          <a href="https://taxpayerportal.ird.gov.np/taxpayer/app.html" target="_blank" rel="noopener" data-en="Old portal (payment voucher)">पुरानो पोर्टल (भुक्तानी भौचर)</a> ·
+          <a href="https://taxpayerportalb.ird.gov.np/" target="_blank" rel="noopener" data-en="New portal (entry & verification)">नयाँ पोर्टल (विवरण र प्रमाणीकरण)</a>
+        </p>
+        <p class="small" data-en="Independent guide based on the IRD portal flow, updated December 2026. Portal screens change often — if a menu name differs, follow the closest match and check the latest IRD notice before filing.">
+          IRD पोर्टलको प्रक्रियामा आधारित स्वतन्त्र मार्गदर्शन, डिसेम्बर २०२६ मा अद्यावधिक।
+          पोर्टलका स्क्रिनहरू बदलिइरहन्छन् — मेनुको नाम फरक भए मिल्दोजुल्दो छान्नुहोस् र
+          दाखिला गर्नुअघि पछिल्लो IRD सूचना जाँच्नुहोस्।
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      /* ================= Language (default: Nepali) ================= */
+      let lang = "ne";
+      const STR = {
+        ne: {
+          namePh: "क्रेताको नाम", panPh: "PAN (भएमा)", addrPh: "ठेगाना", valuePh: "रकम",
+          remove: "हटाउनुहोस्",
+          needRow: "कम्तीमा एक जना क्रेताको नाम, ठेगाना र रकम भर्नुहोस्।",
+          badRow: (n) => `लाइन ${n} अधुरो छ — नाम, ठेगाना र ० भन्दा बढी रकम चाहिन्छ।`,
+          downloaded: "Excel फाइल डाउनलोड भयो। अब चरण २ बाट अगाडि बढ्नुहोस्।",
+          cleared: "सबै लाइन मेटियो।",
+          clearConfirm: "सबै क्रेता विवरण मेट्ने हो?",
+          imported: (n) => `Excel बाट ${n} जना क्रेता load भयो। जाँचेर download गर्नुहोस्।`,
+          saved: "✓ यही device मा सुरक्षित भयो",
+          importFail: "फाइल पढ्न सकिएन। IRD नमुना ढाँचाको .xlsx वा .csv छान्नुहोस्।",
+          importEmpty: "फाइलमा क्रेताको विवरण भेटिएन। शीर्षक लाइन (क्रेताको नाम, ठेगाना, शुल्क लाग्ने मूल्य) छ कि जाँच्नुहोस्।",
+        },
+        en: {
+          namePh: "Buyer name", panPh: "PAN (if any)", addrPh: "Address", valuePh: "Amount",
+          remove: "Remove",
+          needRow: "Enter at least one buyer's name, address and amount.",
+          badRow: (n) => `Row ${n} is incomplete — name, address and an amount above 0 are required.`,
+          downloaded: "Excel file downloaded. Continue from Step 2.",
+          cleared: "All rows cleared.",
+          clearConfirm: "Delete all buyer rows?",
+          imported: (n) => `Loaded ${n} buyers from Excel. Check them, then download.`,
+          saved: "✓ Saved on this device",
+          importFail: "Could not read that file. Choose an .xlsx or .csv in the IRD sample format.",
+          importEmpty: "No buyer rows found. Check the file has the header row (buyer name, address, taxable value).",
+        },
+      };
+
+      document.querySelectorAll("[data-en]").forEach((el) => {
+        el.dataset.ne = el.innerHTML;
+      });
+      function setLang(next) {
+        lang = next;
+        document.documentElement.lang = next;
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.innerHTML = next === "en" ? el.dataset.en : el.dataset.ne;
+        });
+        document.getElementById("langNe").classList.toggle("active", next === "ne");
+        document.getElementById("langEn").classList.toggle("active", next === "en");
+        document.getElementById("langNe").setAttribute("aria-pressed", String(next === "ne"));
+        document.getElementById("langEn").setAttribute("aria-pressed", String(next === "en"));
+        document.querySelectorAll("#buyerRows tr").forEach(applyRowLang);
+        document.querySelectorAll("img[data-en-alt]").forEach((img) => {
+          if (!img.dataset.neAlt) img.dataset.neAlt = img.alt;
+          img.alt = next === "en" ? img.dataset.enAlt : img.dataset.neAlt;
+        });
+        try { localStorage.setItem("spf-lang", next); } catch (e) {}
+      }
+      document.getElementById("langNe").addEventListener("click", () => setLang("ne"));
+      document.getElementById("langEn").addEventListener("click", () => setLang("en"));
+
+      /* ================= Excel builder ================= */
+      const rowsEl = document.getElementById("buyerRows");
+      const msgEl = document.getElementById("builderMsg");
+      const fmt = (n) => "Rs " + n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+      function applyRowLang(tr) {
+        const s = STR[lang];
+        tr.querySelector(".f-name").placeholder = s.namePh;
+        tr.querySelector(".f-pan").placeholder = s.panPh;
+        tr.querySelector(".f-addr").placeholder = s.addrPh;
+        tr.querySelector(".f-value").placeholder = s.valuePh;
+        const labels = lang === "en"
+          ? ["Buyer name", "PAN (if any)", "Address", "Taxable value (Rs)"]
+          : ["क्रेताको नाम", "स्थायी लेखा नं (भएमा)", "ठेगाना", "शुल्क लाग्ने मूल्य (रु.)"];
+        tr.querySelectorAll("td[data-label]").forEach((td, i) => { td.dataset.label = labels[i]; });
+        tr.querySelector(".remove").textContent = "✕";
+        tr.querySelector(".remove").title = s.remove;
+        tr.querySelector(".remove").setAttribute("aria-label", s.remove);
+        tr.querySelector(".f-name").setAttribute("aria-label", s.namePh + " *");
+        tr.querySelector(".f-pan").setAttribute("aria-label", s.panPh);
+        tr.querySelector(".f-addr").setAttribute("aria-label", s.addrPh + " *");
+        tr.querySelector(".f-value").setAttribute("aria-label", s.valuePh + " *");
+      }
+
+      function addRow(data = {}) {
+        const tr = document.createElement("tr");
+        tr.innerHTML =
+          '<td data-label="क्रेताको नाम"><input class="f-name" type="text"></td>' +
+          '<td data-label="स्थायी लेखा नं (भएमा)"><input class="f-pan" type="text" inputmode="numeric"></td>' +
+          '<td data-label="ठेगाना"><input class="f-addr" type="text"></td>' +
+          '<td data-label="शुल्क लाग्ने मूल्य (रु.)"><input class="f-value" type="number" min="0" step="0.01" inputmode="decimal"></td>' +
+          '<td><button type="button" class="remove" aria-label="Remove row">✕</button></td>';
+        tr.querySelector(".f-name").value = data.name || "";
+        tr.querySelector(".f-pan").value = data.pan || "";
+        tr.querySelector(".f-addr").value = data.addr || "";
+        tr.querySelector(".f-value").value = data.value ?? "";
+        tr.querySelector(".remove").addEventListener("click", () => {
+          const next = tr.nextElementSibling || tr.previousElementSibling;
+          tr.remove(); updateTotals();
+          (next ? next.querySelector(".f-name") : document.getElementById("addRow")).focus();
+        });
+        tr.querySelectorAll("input").forEach((i) => i.addEventListener("input", updateTotals));
+        rowsEl.appendChild(tr);
+        applyRowLang(tr);
+        updateTotals();
+        return tr;
+      }
+
+      function readRows() {
+        return [...rowsEl.querySelectorAll("tr")].map((tr) => ({
+          name: tr.querySelector(".f-name").value.trim(),
+          pan: tr.querySelector(".f-pan").value.trim(),
+          addr: tr.querySelector(".f-addr").value.trim(),
+          value: parseFloat(tr.querySelector(".f-value").value) || 0,
+        }));
+      }
+
+      function saveExcelData() {
+        try {
+          localStorage.setItem("spf-excel-v1", JSON.stringify({
+            month: document.getElementById("monthName").value,
+            rows: readRows(),
+          }));
+          document.getElementById("saveState").textContent = STR[lang].saved;
+        } catch (e) {}
+      }
+      function updateTotals() {
+        const rows = readRows().filter((r) => r.name || r.addr || r.value > 0);
+        const total = rows.reduce((sum, r) => sum + r.value, 0);
+        document.getElementById("rowCount").textContent = String(rows.length);
+        document.getElementById("totalValue").textContent = fmt(total);
+        document.getElementById("totalFee").textContent = fmt(total * 0.005);
+        if (window.__spfReady) saveExcelData();
+      }
+
+      document.getElementById("monthName").addEventListener("input", saveExcelData);
+      document.getElementById("addRow").addEventListener("click", () => {
+        const tr = addRow();
+        tr.querySelector(".f-name").focus();
+      });
+      function clearExcelData() {
+        if (!confirm(STR[lang].clearConfirm)) return;
+        rowsEl.innerHTML = "";
+        document.getElementById("monthName").value = "";
+        try { localStorage.removeItem("spf-excel-v1"); } catch (e) {}
+        addRow(); addRow(); addRow();
+        try { localStorage.removeItem("spf-excel-v1"); } catch (e) {}
+        document.getElementById("saveState").textContent = "";
+        msgEl.textContent = STR[lang].cleared;
+        document.getElementById("excel").scrollIntoView({ behavior: "smooth" });
+      }
+      document.getElementById("clearRows").addEventListener("click", clearExcelData);
+      document.getElementById("navClearData").addEventListener("click", clearExcelData);
+
+      /* ---- Minimal .xlsx writer (no library, works offline) ---- */
+      const HEADERS = ["क्रेताको नाम", "स्थायी लेखा नं (उपलब्ध भएकोमा)", "ठेगाना", "शुल्क लाग्ने मूल्य"];
+      const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+      function sheetXml(rows) {
+        const cell = (ref, val, isNum) =>
+          isNum
+            ? `<c r="${ref}"><v>${val}</v></c>`
+            : val === ""
+              ? `<c r="${ref}"/>`
+              : `<c r="${ref}" t="inlineStr"><is><t xml:space="preserve">${esc(val)}</t></is></c>`;
+        let body = `<row r="1">${HEADERS.map((h, i) => cell("ABCD"[i] + "1", h)).join("")}</row>`;
+        rows.forEach((r, idx) => {
+          const n = idx + 2;
+          body += `<row r="${n}">${cell("A" + n, r.name)}${cell("B" + n, r.pan)}${cell("C" + n, r.addr)}${cell("D" + n, r.value, true)}</row>`;
+        });
+        return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:D${rows.length + 1}"/><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="15"/><cols><col min="1" max="2" width="31" customWidth="1"/><col min="3" max="3" width="31" customWidth="1"/><col min="4" max="4" width="20" customWidth="1"/></cols><sheetData>${body}</sheetData></worksheet>`;
+      }
+
+      const CRC_TABLE = (() => {
+        const t = new Int32Array(256);
+        for (let n = 0; n < 256; n++) {
+          let c = n;
+          for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+          t[n] = c;
+        }
+        return t;
+      })();
+      function crc32(bytes) {
+        let c = 0xffffffff;
+        for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+        return (c ^ 0xffffffff) >>> 0;
+      }
+
+      function zipStore(files) {
+        const enc = new TextEncoder();
+        const chunks = [];
+        const central = [];
+        let offset = 0;
+        for (const [name, text] of files) {
+          const nameBytes = enc.encode(name);
+          const data = enc.encode(text);
+          const crc = crc32(data);
+          const local = new DataView(new ArrayBuffer(30));
+          local.setUint32(0, 0x04034b50, true);
+          local.setUint16(4, 20, true);
+          local.setUint16(6, 0x0800, true); // UTF-8 names
+          local.setUint32(14, crc, true);
+          local.setUint32(18, data.length, true);
+          local.setUint32(22, data.length, true);
+          local.setUint16(26, nameBytes.length, true);
+          chunks.push(new Uint8Array(local.buffer), nameBytes, data);
+
+          const cen = new DataView(new ArrayBuffer(46));
+          cen.setUint32(0, 0x02014b50, true);
+          cen.setUint16(4, 20, true);
+          cen.setUint16(6, 20, true);
+          cen.setUint16(8, 0x0800, true);
+          cen.setUint32(16, crc, true);
+          cen.setUint32(20, data.length, true);
+          cen.setUint32(24, data.length, true);
+          cen.setUint16(28, nameBytes.length, true);
+          cen.setUint32(42, offset, true);
+          central.push(new Uint8Array(cen.buffer), nameBytes);
+          offset += 30 + nameBytes.length + data.length;
+        }
+        const centralSize = central.reduce((s, c) => s + c.length, 0);
+        const end = new DataView(new ArrayBuffer(22));
+        end.setUint32(0, 0x06054b50, true);
+        end.setUint16(8, files.length, true);
+        end.setUint16(10, files.length, true);
+        end.setUint32(12, centralSize, true);
+        end.setUint32(16, offset, true);
+        return new Blob([...chunks, ...central, new Uint8Array(end.buffer)], {
+          type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        });
+      }
+
+      function makeXlsx(rows) {
+        return zipStore([
+          ["[Content_Types].xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>`],
+          ["_rels/.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+          ["xl/workbook.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Sheet1" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+          ["xl/_rels/workbook.xml.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>`],
+          ["xl/worksheets/sheet1.xml", sheetXml(rows)],
+        ]);
+      }
+
+      document.getElementById("downloadExcel").addEventListener("click", () => {
+        const all = readRows();
+        const rows = all.filter((r) => r.name || r.addr || r.value > 0);
+        if (rows.length === 0) { msgEl.textContent = STR[lang].needRow; return; }
+        const bad = rows.findIndex((r) => !r.name || !r.addr || !(r.value > 0));
+        if (bad !== -1) { msgEl.textContent = STR[lang].badRow(bad + 1); return; }
+        const month = document.getElementById("monthName").value.trim().replace(/[^\w\- ]/g, "").trim();
+        const filename = month ? `SkillPromotion-${month}.xlsx` : "SkillPromotion.xlsx";
+        const url = URL.createObjectURL(makeXlsx(rows));
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        msgEl.textContent = STR[lang].downloaded;
+      });
+
+
+      /* ---- Load existing Excel (.xlsx / .csv) into the builder ---- */
+      const decodeXml = (t) => t.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
+      const xmlTexts = (xml) => [...xml.matchAll(/<t[^>]*>([^<]*)<\/t>/g)].map((m) => decodeXml(m[1])).join("");
+
+      async function unzipEntries(buffer) {
+        const view = new DataView(buffer);
+        const bytes = new Uint8Array(buffer);
+        let eocd = -1;
+        for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 65558); i--) {
+          if (view.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+        }
+        if (eocd === -1) throw new Error("not a zip");
+        const count = view.getUint16(eocd + 10, true);
+        let off = view.getUint32(eocd + 16, true);
+        const entries = {};
+        const dec = new TextDecoder();
+        for (let n = 0; n < count; n++) {
+          const method = view.getUint16(off + 10, true);
+          const compSize = view.getUint32(off + 20, true);
+          const nameLen = view.getUint16(off + 28, true);
+          const extraLen = view.getUint16(off + 30, true);
+          const commentLen = view.getUint16(off + 32, true);
+          const localOff = view.getUint32(off + 42, true);
+          const name = dec.decode(bytes.slice(off + 46, off + 46 + nameLen));
+          const lNameLen = view.getUint16(localOff + 26, true);
+          const lExtraLen = view.getUint16(localOff + 28, true);
+          const dataStart = localOff + 30 + lNameLen + lExtraLen;
+          const comp = bytes.slice(dataStart, dataStart + compSize);
+          if (method === 0) entries[name] = dec.decode(comp);
+          else if (method === 8) {
+            const stream = new Blob([comp]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+            entries[name] = await new Response(stream).text();
+          }
+          off += 46 + nameLen + extraLen + commentLen;
+        }
+        return entries;
+      }
+
+      function sheetToGrid(entries) {
+        const shared = entries["xl/sharedStrings.xml"]
+          ? [...entries["xl/sharedStrings.xml"].matchAll(/<si>(.*?)<\/si>/gs)].map((m) => xmlTexts(m[1]))
+          : [];
+        const sheetName = Object.keys(entries).find((k) => /^xl\/worksheets\/sheet\d+\.xml$/.test(k));
+        if (!sheetName) throw new Error("no sheet");
+        const grid = [];
+        for (const rowMatch of entries[sheetName].matchAll(/<row[^>]*>(.*?)<\/row>/gs)) {
+          const row = [];
+          for (const cellMatch of rowMatch[1].matchAll(/<c\s+([^>]*?)(?:\/>|>(.*?)<\/c>)/gs)) {
+            const attrs = cellMatch[1];
+            const inner = cellMatch[2] || "";
+            const ref = (attrs.match(/r="([A-Z]+)\d+"/) || [])[1] || "";
+            let col = 0;
+            for (const ch of ref) col = col * 26 + (ch.charCodeAt(0) - 64);
+            col -= 1;
+            const type = (attrs.match(/t="([^"]+)"/) || [])[1] || "";
+            let value = "";
+            if (type === "inlineStr") value = xmlTexts(inner);
+            else {
+              const v = (inner.match(/<v>([^<]*)<\/v>/) || [])[1];
+              if (v !== undefined) value = type === "s" ? (shared[parseInt(v, 10)] ?? "") : decodeXml(v);
+            }
+            if (col >= 0) row[col] = value;
+          }
+          grid.push(row);
+        }
+        return grid;
+      }
+
+      function gridToBuyers(grid) {
+        const norm = (t) => String(t || "").replace(/\s+/g, "").toLowerCase();
+        let headerIdx = grid.findIndex((r) => r.some((c) => norm(c).includes("क्रेताको") || norm(c) === "name" || norm(c).includes("buyer")));
+        if (headerIdx === -1) headerIdx = 0;
+        const head = (grid[headerIdx] || []).map(norm);
+        const find = (...keys) => head.findIndex((h) => keys.some((k) => h.includes(k)));
+        let cName = find("क्रेताको", "buyer", "name");
+        let cPan = find("स्थायी", "pan");
+        let cAddr = find("ठेगाना", "address");
+        let cVal = find("शुल्कलाग्ने", "taxable", "value", "amount", "मूल्य");
+        if (cName === -1) cName = 0;
+        if (cPan === -1) cPan = 1;
+        if (cAddr === -1) cAddr = 2;
+        if (cVal === -1) cVal = 3;
+        return grid.slice(headerIdx + 1)
+          .map((r) => ({
+            name: String(r[cName] || "").trim(),
+            pan: String(r[cPan] || "").trim(),
+            addr: String(r[cAddr] || "").trim(),
+            value: parseFloat(String(r[cVal] || "").replace(/,/g, "")) || 0,
+          }))
+          .filter((r) => r.name || r.addr || r.value > 0);
+      }
+
+      function csvToGrid(text) {
+        return text.replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim()).map((line) => {
+          const cells = [];
+          let cur = "", inQ = false;
+          for (let i = 0; i < line.length; i++) {
+            const ch = line[i];
+            if (inQ) {
+              if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+              else if (ch === '"') inQ = false;
+              else cur += ch;
+            } else if (ch === '"') inQ = true;
+            else if (ch === ",") { cells.push(cur); cur = ""; }
+            else cur += ch;
+          }
+          cells.push(cur);
+          return cells;
+        });
+      }
+
+      document.getElementById("importFile").addEventListener("change", async (event) => {
+        const file = event.target.files[0];
+        event.target.value = "";
+        if (!file) return;
+        try {
+          const grid = /\.csv$/i.test(file.name)
+            ? csvToGrid(await file.text())
+            : sheetToGrid(await unzipEntries(await file.arrayBuffer()));
+          const buyers = gridToBuyers(grid);
+          if (buyers.length === 0) { msgEl.textContent = STR[lang].importEmpty; return; }
+          rowsEl.innerHTML = "";
+          buyers.forEach((b) => addRow(b));
+          updateTotals();
+          msgEl.textContent = STR[lang].imported(buyers.length);
+          document.getElementById("excel").scrollIntoView({ behavior: "smooth" });
+        } catch (e) {
+          msgEl.textContent = STR[lang].importFail;
+        }
+      });
+
+      /* ================= To-do checklist (synced, saved on device) ================= */
+      const boxes = [...document.querySelectorAll(".done")];
+      const todos = [...document.querySelectorAll(".todo")];
+      const doneCount = document.getElementById("doneCount");
+      const navDone = document.getElementById("navDone");
+      function renderTodo() {
+        const n = boxes.filter((b) => b.checked).length;
+        doneCount.textContent = String(n);
+        navDone.textContent = String(n);
+        boxes.forEach((b, i) => {
+          b.closest(".step").classList.toggle("is-done", b.checked);
+          if (todos[i]) {
+            todos[i].checked = b.checked;
+            todos[i].closest("li").classList.toggle("is-done", b.checked);
+          }
+        });
+        try { localStorage.setItem("spf-todo", JSON.stringify(boxes.map((b) => b.checked))); } catch (e) {}
+      }
+      boxes.forEach((box) => box.addEventListener("change", renderTodo));
+      todos.forEach((todo) =>
+        todo.addEventListener("change", () => {
+          const i = Number(todo.dataset.step);
+          if (boxes[i]) boxes[i].checked = todo.checked;
+          renderTodo();
+        })
+      );
+      function resetTodo() {
+        boxes.forEach((b) => { b.checked = false; });
+        renderTodo();
+      }
+      document.getElementById("resetTodo").addEventListener("click", resetTodo);
+      document.getElementById("resetTodo2").addEventListener("click", resetTodo);
+      try {
+        const savedTodo = JSON.parse(localStorage.getItem("spf-todo") || "[]");
+        boxes.forEach((b, i) => { b.checked = !!savedTodo[i]; });
+      } catch (e) {}
+      renderTodo();
+
+      /* ================= Init (restore device-saved data) ================= */
+      let restored = false;
+      try {
+        const savedData = JSON.parse(localStorage.getItem("spf-excel-v1") || "null");
+        if (savedData && Array.isArray(savedData.rows) && savedData.rows.length) {
+          document.getElementById("monthName").value = savedData.month || "";
+          savedData.rows.forEach((r) => addRow(r));
+          restored = true;
+        }
+      } catch (e) {}
+      if (!restored) { addRow(); addRow(); addRow(); }
+      window.__spfReady = true;
+      updateTotals();
+      let saved = null;
+      try { saved = localStorage.getItem("spf-lang"); } catch (e) {}
+      setLang(saved === "en" ? "en" : "ne"); // default Nepali
+    </script>
+
+    <style>
+      /* Minimal portfolio style: plain, grouped lists, rules instead of cards */
+      :root {
+        --ink: #111; --muted: #444; --faint: #666; --line: #ddd; --soft: #f7f7f7;
+        --blue: #0645ad; --gold: #8a5a00; --ok: #0e6b2e; --danger: #b3261e;
+        --fill: #fffbe6; --fill-line: #d98e00;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0; background: #fff; color: var(--ink);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+        font-size: 19px; line-height: 1.75;
+      }
+      a { color: var(--blue); text-underline-offset: 3px; }
+      .mono, .eyebrow, .check {
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Noto Sans Devanagari", monospace;
+      }
+      /* Sticky nav */
+      .topnav {
+        position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96);
+        border-bottom: 1px solid var(--ink); padding: 10px 16px;
+        display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
+        font-size: .98rem;
+      }
+      .topnav .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+      .nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+      .nav-actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .topnav button {
+        font: inherit; background: #fff; border: 1px solid var(--ink); border-radius: 6px;
+        min-height: 44px; padding: 7px 14px; cursor: pointer;
+      }
+      .topnav button.active { background: var(--ink); color: #fff; }
+      .todo-progress { font-weight: 700; border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; min-height: 44px; display: inline-flex; align-items: center; }
+      .lang-group { display: inline-flex; gap: 6px; }
+      .page { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+      .hero { padding: 26px 0 6px; }
+      .eyebrow { color: var(--faint); font-size: .95rem; margin: 0 0 8px; }
+      .free-badge { display: inline-block; border: 1px solid var(--ok); color: var(--ok); font-weight: 700; border-radius: 6px; padding: 6px 14px; margin: 0 0 16px; }
+      h1 { font-size: clamp(2.2rem, 7vw, 3.2rem); line-height: 1.18; margin: 0 0 14px; letter-spacing: -.01em; }
+      h1 .alt { color: var(--faint); }
+      h2 { font-size: clamp(1.55rem, 5vw, 1.95rem); line-height: 1.35; margin: 0 0 10px; }
+      .lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 22px; }
+      .facts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); margin-bottom: 18px; }
+      .facts div { padding: 14px 14px 14px 0; }
+      .facts strong { display: block; font-size: 1.5rem; line-height: 1.3; }
+      .facts small { color: var(--faint); font-size: .92rem; }
+      .jump { display: flex; flex-wrap: wrap; gap: 8px 22px; padding-bottom: 22px; font-weight: 600; }
+      .jump a { min-height: 48px; display: inline-flex; align-items: center; }
+      section.card { border-top: 2px solid var(--ink); padding: 28px 0 8px; margin: 34px 0 0; }
+      .month { display: block; font-weight: 700; margin: 18px 0 4px; max-width: 340px; }
+      .month input, td input {
+        width: 100%; font: inherit; font-size: 1.1rem; color: var(--ink);
+        background: var(--fill); border: 2px solid var(--fill-line); border-radius: 6px;
+        padding: 13px 14px; min-height: 54px;
+      }
+      .month input { margin-top: 8px; }
+      td input::placeholder { color: #6f5f33; }
+      input:focus { outline: 3px solid #bcd4f5; border-color: var(--blue); }
+      .flow { margin: 16px 0; padding-left: 1.6rem; display: grid; gap: 8px; font-size: 1.08rem; }
+      .legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 6px; }
+      .swatch { width: 26px; height: 26px; border-radius: 6px; display: inline-block; vertical-align: middle; }
+      .swatch.fillable { background: var(--fill); border: 2px solid var(--fill-line); }
+      .swatch.readonly { background: var(--soft); border: 2px solid var(--line); }
+      .table-wrap { margin: 16px 0; overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: middle; }
+      th { border-bottom: 2px solid var(--ink); font-size: 1.02rem; white-space: nowrap; }
+      .remove { border: 1px solid var(--line); background: #fff; color: var(--danger); width: 48px; height: 48px; border-radius: 6px; font-size: 1.15rem; cursor: pointer; }
+      .builder-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+      .btn {
+        font: inherit; font-weight: 700; border-radius: 6px; min-height: 56px;
+        padding: 13px 22px; cursor: pointer; border: 1.5px solid var(--ink); background: #fff; color: var(--ink);
+      }
+      .btn.secondary { color: var(--ink); }
+      .btn.ghost { color: var(--muted); border-color: var(--line); }
+      .btn.danger { color: var(--danger); border-color: var(--danger); }
+      .btn.primary { background: var(--ink); color: #fff; }
+      .btn.big { font-size: 1.2rem; min-height: 64px; width: 100%; }
+      .btn.small-btn { min-height: 48px; padding: 9px 16px; }
+      .file-btn { display: inline-flex; align-items: center; position: relative; }
+      .totals { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 20px 0 6px; }
+      .totals div { padding: 14px 14px 14px 0; }
+      .totals small { display: block; color: var(--faint); font-size: .92rem; }
+      .totals strong { font-size: 1.4rem; }
+      .totals .fee strong { color: var(--ok); }
+      .msg { min-height: 1.6em; color: var(--danger); font-weight: 700; margin: 10px 0; }
+      .small { font-size: 1rem; color: var(--muted); }
+      .section-head { margin-top: 42px; border-top: 2px solid var(--ink); padding-top: 28px; }
+      .section-head p { color: var(--muted); margin: 0; }
+      /* To-do */
+      .todo-box { border: 1.5px solid var(--ink); border-radius: 8px; padding: 20px 22px; margin: 22px 0 6px; }
+      .todo-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+      .todo-head h3 { margin: 0; font-size: 1.35rem; }
+      .todo-list { list-style: none; margin: 14px 0 0; padding: 0; }
+      .todo-list li { border-top: 1px solid var(--line); }
+      .todo-list label { display: flex; gap: 14px; align-items: center; min-height: 56px; padding: 8px 0; cursor: pointer; }
+      .todo-list input { width: 28px; height: 28px; accent-color: var(--ok); flex: none; }
+      .todo-list li.is-done a { color: var(--faint); text-decoration: line-through; }
+      /* Steps as grouped list */
+      .steps { list-style: none; padding: 0; margin: 10px 0 0; }
+      .step { border-top: 1px solid var(--line); padding: 28px 0 18px; }
+      .step.highlight { border-top: 3px solid var(--ink); }
+      .step.is-done { opacity: .62; }
+      .step.is-done h3 { color: var(--ok); }
+      .check { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-weight: 700; font-size: .98rem; cursor: pointer; min-height: 48px; }
+      .check input { width: 28px; height: 28px; accent-color: var(--ok); flex: none; }
+      .step h3 { margin: 4px 0 10px; font-size: 1.5rem; line-height: 1.4; }
+      .step p { margin: 0 0 12px; }
+      .step ul, .mistakes { margin: 10px 0 0; padding-left: 1.4rem; }
+      .step li, .mistakes li { margin: 10px 0; }
+      .warn { border-left: 4px solid var(--gold); background: #fffaf0; padding: 12px 16px; margin-top: 16px !important; }
+      .fix { border-top: 3px solid var(--gold) !important; }
+      .fix ol { padding-left: 1.5rem; }
+      .fix li { margin: 12px 0; }
+      footer { color: var(--muted); margin-top: 44px; border-top: 1px solid var(--line); padding-top: 20px; }
+      /* Screenshots */
+      .shot { margin: 22px 0 10px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+      .shot img { width: 100%; height: auto; display: block; }
+      .shot figcaption { padding: 13px 16px; background: var(--soft); color: var(--muted); font-size: 1rem; border-top: 1px solid var(--line); }
+      /* Accessibility & keyboard */
+      .skip-link { position: absolute; left: 16px; top: -80px; z-index: 50; background: var(--ink); color: #fff; font-weight: 700; padding: 14px 22px; border-radius: 0 0 8px 8px; text-decoration: none; }
+      .skip-link:focus { top: 0; }
+      .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+      .visually-hidden-input { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+      .file-btn:focus-within { outline: 4px solid var(--blue); outline-offset: 3px; }
+      a:focus-visible, button:focus-visible, input:focus-visible, .check:focus-within, .todo-list label:focus-within {
+        outline: 4px solid var(--blue); outline-offset: 3px; border-radius: 6px;
+      }
+      td input:focus-visible, .month input:focus-visible { outline-offset: 0; }
+      section[id], .step { scroll-margin-top: 170px; }
+      @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      }
+      @media (forced-colors: active) {
+        .btn, .topnav button, td input, .month input, .shot, .todo-box { border: 2px solid CanvasText; }
+        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid Highlight; }
+      }
+      /* Mobile */
+      @media (max-width: 700px) {
+        body { font-size: 18.5px; }
+        .page { padding: 20px 16px 64px; }
+        .topnav { gap: 6px 10px; padding: 8px 12px; font-size: .94rem; }
+        .topnav button { min-height: 42px; padding: 6px 11px; }
+        .todo-progress { min-height: 42px; padding: 6px 10px; }
+        .brand { order: 1; }
+        .lang-group { order: 2; margin-left: auto; }
+        .nav-links { display: none; }
+        .nav-actions { margin-left: 0; order: 3; width: 100%; flex-wrap: nowrap; }
+        .nav-actions > button { flex: 1; white-space: nowrap; }
+        .facts { grid-template-columns: repeat(3, 1fr); }
+        .facts div { padding: 12px 8px 12px 0; }
+        .facts strong { font-size: 1.18rem; }
+        .facts small { font-size: .88rem; }
+        .totals { grid-template-columns: repeat(3, 1fr); }
+        .totals div { padding: 12px 8px 12px 0; }
+        .totals strong { font-size: 1.12rem; }
+        .totals small { font-size: .88rem; }
+        .builder-actions .btn { flex: 1 1 42%; }
+        #buyerTable thead { display: none; }
+        #buyerTable, #buyerTable tbody, #buyerTable tr, #buyerTable td { display: block; width: 100%; }
+        #buyerTable tr { border: 1.5px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 16px; background: var(--soft); }
+        #buyerTable td { border: none; padding: 6px 0; }
+        #buyerTable td[data-label]::before { content: attr(data-label); display: block; font-weight: 700; margin-bottom: 6px; }
+        #buyerTable td:last-child { text-align: right; padding-top: 10px; }
+      }
+      @media print {
+        .jump, .topnav, .builder, .check input, .todo-box button { display: none; }
+        body { font-size: 14pt; }
+        .step, .shot { break-inside: avoid; }
+      }
+    </style>
+  </body>
+</html>
