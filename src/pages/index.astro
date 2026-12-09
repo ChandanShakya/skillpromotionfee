@@ -70,6 +70,8 @@ const updated = "December 2026";
         <a href="#excel">Excel</a>
         <a href="#steps" data-en="Steps">चरणहरू</a>
         <a href="#verify-fix" data-en="Verify fix">प्रमाणीकरण समस्या</a>
+        <a href="#faq" data-en="FAQ">प्रश्नहरू</a>
+        <a href="#rules" data-en="Rules">नियमहरू</a>
       </div>
       <div class="nav-actions">
         <span class="todo-progress" aria-live="polite">✓ <span id="navDone">0</span>/6</span>
@@ -188,16 +190,16 @@ const updated = "December 2026";
             <button type="button" id="resetTodo2" class="btn ghost small-btn" data-en="Clear all ticks">सबै टिक मेट्नुहोस्</button>
           </div>
           <ol class="todo-list">
-            <li><label><input type="checkbox" class="todo" data-step="0" /> <a href="#excel" data-en="Create the Excel file (buyer list)">Excel फाइल बनाउनुहोस् (क्रेता सूची)</a></label></li>
-            <li><label><input type="checkbox" class="todo" data-step="1" /> <a href="#steps" data-en="Pay the voucher (Skill Promotion Fee, 11413)">भौचर तिर्नुहोस् (सिप प्रवर्द्धन शुल्क, 11413)</a></label></li>
-            <li><label><input type="checkbox" class="todo" data-step="2" /> <a href="#steps" data-en="Register entry + load Excel on new portal">नयाँ पोर्टलमा विवरण दर्ता + Excel load गर्नुहोस्</a></label></li>
-            <li><label><input type="checkbox" class="todo" data-step="3" /> <a href="#steps" data-en="Add voucher → Save → Submit (note Submission No.)">भौचर थप्नुहोस् → Save → Submit (Submission No. नोट गर्नुहोस्)</a></label></li>
-            <li><label><input type="checkbox" class="todo" data-step="4" /> <a href="#steps" data-en="Verify, then confirm in the Verified list">प्रमाणीकरण गर्नुहोस्, Verified सूचीमा निश्चित गर्नुहोस्</a></label></li>
-            <li><label><input type="checkbox" class="todo" data-step="5" /> <a href="#steps" data-en="Print/save preview + voucher + Excel">Preview + भौचर + Excel छाप्नुहोस्/राख्नुहोस्</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="0" /> <a href="#step1" data-en="Create the Excel file (buyer list)">Excel फाइल बनाउनुहोस् (क्रेता सूची)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="1" /> <a href="#step2" data-en="Pay the voucher (Skill Promotion Fee, 11413)">भौचर तिर्नुहोस् (सिप प्रवर्द्धन शुल्क, 11413)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="2" /> <a href="#step3" data-en="Register entry + load Excel on new portal">नयाँ पोर्टलमा विवरण दर्ता + Excel load गर्नुहोस्</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="3" /> <a href="#step4" data-en="Add voucher → Save → Submit (note Submission No.)">भौचर थप्नुहोस् → Save → Submit (Submission No. नोट गर्नुहोस्)</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="4" /> <a href="#step5" data-en="Verify, then confirm in the Verified list">प्रमाणीकरण गर्नुहोस्, Verified सूचीमा निश्चित गर्नुहोस्</a></label></li>
+            <li><label><input type="checkbox" class="todo" data-step="5" /> <a href="#step6" data-en="Print/save preview + voucher + Excel">Preview + भौचर + Excel छाप्नुहोस्/राख्नुहोस्</a></label></li>
           </ol>
         </div>
         <ol class="steps">
-          <li class="step">
+          <li class="step" id="step1">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 1 done">चरण १ पूरा भयो</span></label>
             <h3 data-en="Prepare the Excel file">Excel फाइल तयार गर्नुहोस्</h3>
             <p data-en="Use the builder above, or fill the IRD sample file. Columns must stay exactly: buyer name, PAN (if available), address, taxable value.">
@@ -210,7 +212,7 @@ const updated = "December 2026";
             </ul>
           </li>
 
-          <li class="step">
+          <li class="step" id="step2">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 2 done">चरण २ पूरा भयो</span></label>
             <h3 data-en="Pay the voucher first">पहिले भौचर तिर्नुहोस्</h3>
             <p data-en="Go to the <a href='https://taxpayerportal.ird.gov.np/taxpayer/app.html' target='_blank' rel='noopener'>old Taxpayer Portal</a> → <strong>General → TaxPayer Login</strong> → <strong>Payment Voucher</strong>.">
@@ -238,7 +240,7 @@ const updated = "December 2026";
             <p class="warn" data-en="Pay before submitting. The entry form asks for the paid voucher details.">पेश गर्नुअघि तिर्नुहोस्। विवरण फाराममा तिरेको भौचरको विवरण मागिन्छ।</p>
           </li>
 
-          <li class="step">
+          <li class="step" id="step3">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 3 done">चरण ३ पूरा भयो</span></label>
             <h3 data-en="Register the monthly entry">मासिक विवरण दर्ता गर्नुहोस्</h3>
             <p data-en="Open the <a href='https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main' target='_blank' rel='noopener'>Skill Promotion Fee entry page</a> on the new portal and click <strong>Register</strong>.">
@@ -263,7 +265,7 @@ const updated = "December 2026";
 
           </li>
 
-          <li class="step">
+          <li class="step" id="step4">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 4 done">चरण ४ पूरा भयो</span></label>
             <h3 data-en="Add the voucher, save, submit">भौचर थप्नुहोस्, Save र Submit गर्नुहोस्</h3>
             <ul>
@@ -279,7 +281,7 @@ const updated = "December 2026";
             <p class="warn" data-en="Submitting is not finishing. Without Step 5, the filing is not verified.">Submit मात्रले पुग्दैन। चरण ५ बिना दाखिला प्रमाणित हुँदैन।</p>
           </li>
 
-          <li class="step highlight">
+          <li class="step highlight" id="step5">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 5 done">चरण ५ पूरा भयो</span></label>
             <h3 data-en="Verify the submission">विवरण प्रमाणीकरण गर्नुहोस्</h3>
             <p data-en="Log in to the <a href='https://taxpayerportalb.ird.gov.np/' target='_blank' rel='noopener'>new Taxpayer Portal</a>, then <strong>Services → Submission Verification</strong> (direct: <a href='https://taxpayerportalb.ird.gov.np/general/Verification' target='_blank' rel='noopener'>Verification page</a>).">
@@ -300,7 +302,7 @@ const updated = "December 2026";
 
           </li>
 
-          <li class="step">
+          <li class="step" id="step6">
             <label class="check"><input type="checkbox" class="done" /><span data-en="Step 6 done">चरण ६ पूरा भयो</span></label>
             <h3 data-en="Print and keep records">छाप्नुहोस् र अभिलेख राख्नुहोस्</h3>
             <ul>
@@ -383,6 +385,7 @@ const updated = "December 2026";
           पोर्टलका स्क्रिनहरू बदलिइरहन्छन् — मेनुको नाम फरक भए मिल्दोजुल्दो छान्नुहोस् र
           दाखिला गर्नुअघि पछिल्लो IRD सूचना जाँच्नुहोस्।
         </p>
+      <p><a href="#main" data-en="↑ Back to top">↑ माथि जानुहोस्</a></p>
       </footer>
     </main>
 
