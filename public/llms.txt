@@ -1,0 +1,12 @@
+# सिप प्रवर्द्धन शुल्क (Skill Promotion Fee) — Nepal Guide
+
+> Free Nepali/English guide for gold and silver sellers in Nepal to file the monthly Skill Promotion Fee (0.5%) with the Inland Revenue Department: create the buyer Excel file, pay the voucher, submit the entry, and verify it.
+
+## Main page
+- [Skill Promotion Fee guide](https://skillpromotionfee.chandanshakya.com.np/): Excel builder, 6 filing steps with screenshots, verify-fix troubleshooting, FAQ, official IRD Procedure 2083 rules, printable A4 checklist.
+
+## Key facts
+- Rate: 0.5% of taxable value, collected from the final consumer.
+- Deadline: by the 25th of the following month, even with zero sales.
+- Filing is complete only when the entry appears in the Verified list.
+- Official source: https://ird.gov.np/content/13653/procedures-relating-to-sip-promotion-fees--2083/
