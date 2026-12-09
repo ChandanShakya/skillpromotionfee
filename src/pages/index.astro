@@ -100,6 +100,10 @@ const updated = "December 2026";
           <div><strong data-en="By the 25th">२५ गतेभित्र</strong><small data-en="of the following month">अर्को महिनाको</small></div>
           <div><strong data-en="6 steps">६ चरण</strong><small data-en="Excel → pay → submit → verify">Excel → भुक्तानी → पेश → प्रमाणीकरण</small></div>
         </div>
+        <div class="hero-cta">
+          <a class="btn primary" href="#excel" data-en="Start: create Excel →">सुरु गर्नुहोस्: Excel बनाउनुहोस् →</a>
+          <a class="btn" href="#verify-fix" data-en="Verify not working?">Verify भएन?</a>
+        </div>
         <nav class="jump" aria-label="Guide sections / मार्गदर्शन खण्डहरू">
           <a href="#excel" data-en="Create Excel">Excel बनाउनुहोस्</a>
           <a href="#steps" data-en="Steps">चरणहरू</a>
@@ -127,7 +131,8 @@ const updated = "December 2026";
 
         <label class="month">
           <span data-en="Month name (for the file name)">महिनाको नाम (फाइलको नामका लागि)</span>
-          <input id="monthName" type="text" placeholder="Shrawan" autocomplete="off" />
+          <input id="monthName" type="text" list="bsMonths" placeholder="जस्तै: मंसिर" autocomplete="off" />
+          <datalist id="bsMonths"><option value="Baisakh"></option><option value="Jestha"></option><option value="Ashadh"></option><option value="Shrawan"></option><option value="Bhadra"></option><option value="Ashwin"></option><option value="Kartik"></option><option value="Mangsir"></option><option value="Poush"></option><option value="Magh"></option><option value="Falgun"></option><option value="Chaitra"></option></datalist>
         </label>
 
         <div class="table-wrap">
@@ -152,6 +157,7 @@ const updated = "December 2026";
             <span data-en="📂 Load from Excel">📂 Excel बाट load गर्नुहोस्</span>
             <input id="importFile" class="visually-hidden-input" type="file" accept=".xlsx,.csv" aria-label="Load Excel file / Excel फाइल load गर्नुहोस्" />
           </label>
+          <button type="button" id="exampleRow" class="btn ghost" data-en="👀 See example">👀 उदाहरण हेर्नुहोस्</button>
           <button type="button" id="clearRows" class="btn danger" data-en="🗑 Clear all">🗑 सबै मेट्नुहोस्</button>
         </div>
         <p class="small" data-en="Already have the Excel file? Load it here to check, edit and download again. .xlsx and .csv both work. Nothing leaves your browser.">
@@ -385,7 +391,13 @@ const updated = "December 2026";
           पोर्टलका स्क्रिनहरू बदलिइरहन्छन् — मेनुको नाम फरक भए मिल्दोजुल्दो छान्नुहोस् र
           दाखिला गर्नुअघि पछिल्लो IRD सूचना जाँच्नुहोस्।
         </p>
-      <p><a href="#main" data-en="↑ Back to top">↑ माथि जानुहोस्</a></p>
+      <div class="share-row">
+          <strong data-en="Share with other shopkeepers:">अन्य पसलेलाई पठाउनुहोस्:</strong>
+          <a class="btn ghost small-btn" target="_blank" rel="noopener" href="https://wa.me/?text=%E0%A4%B8%E0%A4%BF%E0%A4%AA%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%A8%20%E0%A4%B6%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%95%20%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%3A%20https%3A%2F%2Fskillpromotionfee.chandanshakya.com.np">WhatsApp</a>
+          <a class="btn ghost small-btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fskillpromotionfee.chandanshakya.com.np">Facebook</a>
+          <button type="button" id="copyLink" class="btn ghost small-btn" data-en="📋 Copy link">📋 Link copy</button>
+        </div>
+        <p><a href="#main" data-en="↑ Back to top">↑ माथि जानुहोस्</a></p>
       </footer>
     </main>
 
@@ -535,6 +547,27 @@ const updated = "December 2026";
         msgEl.textContent = STR[lang].cleared;
         document.getElementById("excel").scrollIntoView({ behavior: "smooth" });
       }
+      document.getElementById("exampleRow").addEventListener("click", () => {
+        rowsEl.innerHTML = "";
+        addRow({ name: "उदाहरण क्रेता", pan: "", addr: "काठमाडौं", value: 100000 });
+        addRow({ name: "Example Buyer", pan: "123456789", addr: "Lalitpur", value: 50000 });
+        addRow();
+        msgEl.textContent = lang === "en" ? "Example filled — replace with your real buyers, or Clear all." : "उदाहरण भरियो — आफ्ना वास्तविक क्रेता हाल्नुहोस्, वा सबै मेट्नुहोस्।";
+      });
+      async function copyText(text, btn) {
+        try { await navigator.clipboard.writeText(text); const old = btn.textContent; btn.textContent = "✓ Copy भयो"; setTimeout(() => { btn.textContent = old; }, 1600); }
+        catch (e) { msgEl.textContent = text; }
+      }
+      document.getElementById("copyTotal").addEventListener("click", (e) => {
+        const total = readRows().reduce((sum, r) => sum + (Number(r.value) || 0), 0);
+        copyText(String(total), e.currentTarget);
+      });
+      document.getElementById("copyFee").addEventListener("click", (e) => {
+        const total = readRows().reduce((sum, r) => sum + (Number(r.value) || 0), 0);
+        copyText((total * 0.005).toFixed(2), e.currentTarget);
+      });
+      document.getElementById("copyLink").addEventListener("click", (e) =>
+        copyText("https://skillpromotionfee.chandanshakya.com.np", e.currentTarget));
       document.getElementById("clearRows").addEventListener("click", clearExcelData);
       document.getElementById("navClearData").addEventListener("click", clearExcelData);
 
@@ -979,6 +1012,10 @@ const updated = "December 2026";
         .btn, .topnav button, td input, .month input, .shot, .todo-box { border: 2px solid CanvasText; }
         a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid Highlight; }
       }
+      .hero-cta { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 18px; }
+      .hero-cta .btn { display: inline-flex; align-items: center; text-decoration: none; }
+      .share-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 18px 0; }
+      .share-row a.btn { display: inline-flex; align-items: center; text-decoration: none; }
       /* Mobile */
       @media (max-width: 700px) {
         body { font-size: 18.5px; }
