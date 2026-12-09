@@ -3,7 +3,7 @@
    Everything else is display:none so it adds no blank pages.
    ========================================================================== */
 @media print {
-  @page { size: A4; margin: 10mm; }
+  @page { size: A4; margin: 9mm; }
 
   .skip-link, .topnav, main > :not(#cheatsheet), footer,
   #cheatsheet > :not(details), .sheet-details > summary { display: none !important; }
@@ -14,9 +14,13 @@
   .sheet { border: none; border-radius: 0; padding: 0; margin: 0; max-width: none; font-size: 10.5pt; line-height: 1.4; break-inside: avoid; }
   .sheet-head h3 { font-size: 17pt; }
   .sheet-facts strong { font-size: 16pt; }
-  .sheet-steps li { padding: 7px 0; }
+  .sheet-steps li { padding: 5px 0; }
   .sheet-box input { width: 8mm; height: 8mm; }
   .sheet-text a { color: #000; font-size: 9.5pt; }
-  .sheet-blanks { margin-top: 12mm; gap: 12mm 8mm; }
+  .sheet-blanks { margin-top: 6mm; gap: 6mm 8mm; } .sheet-blanks > span { padding-bottom: 12px; }
+  .sheet-year-title { margin: 5mm 0 2mm; font-size: 11pt; }
+  .sheet-year { font-size: 9.5pt; }
+  .sheet-year th, .sheet-year td { padding: 4px 8px; }
+  .sheet-year td { height: 5mm; }
   .sheet, .sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }

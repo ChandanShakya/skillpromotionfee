@@ -27,6 +27,8 @@ const steps = [
     en: "<b>Keep records</b> — print Preview + voucher + Excel. File a nil return even with no sales." },
 ];
 
+const months = ["बैशाख","जेठ","असार","श्रावण","भदौ","असोज","कार्तिक","मंसिर","पुस","माघ","फागुन","चैत"];
+
 const blanks = [
   ["महिना", "Month"], ["Submission No.", "Submission No."],
   ["भौचर नं.", "Voucher no."], ["शुल्क रकम (रु.)", "Fee amount (Rs)"],
@@ -51,7 +53,7 @@ const blanks = [
         <img src="/logo.svg" alt="" width="48" height="48" />
         <div>
           <h3 data-en="Skill Promotion Fee — monthly checklist">सिप प्रवर्द्धन शुल्क — मासिक Checklist</h3>
-          <p>{SITE}</p>
+          <p><a href={`https://${SITE}/`}>{SITE}</a></p>
         </div>
       </header>
 
@@ -80,6 +82,22 @@ const blanks = [
       <div class="sheet-blanks">
         {blanks.map(([ne, en]) => <span><span data-en={en}>{ne}</span>:</span>)}
       </div>
+
+      <h4 class="sheet-year-title" data-en="Year record — write each month after verifying">वर्ष अभिलेख — प्रमाणीकरणपछि हरेक महिना लेख्नुहोस्</h4>
+      <table class="sheet-year">
+        <thead>
+          <tr>
+            <th data-en="Month">महिना</th><th>Submission No.</th>
+            <th data-en="Voucher no.">भौचर नं.</th><th data-en="Fee (Rs)">शुल्क (रु.)</th>
+            <th data-en="Verified ✓">प्रमाणित ✓</th>
+          </tr>
+        </thead>
+        <tbody>
+          {months.map((m) => (
+            <tr><td>{m}</td><td></td><td></td><td></td><td class="sheet-tick"></td></tr>
+          ))}
+        </tbody>
+      </table>
     </article>
   </details>
 </section>
