@@ -27,7 +27,7 @@ const steps = [
     en: "<b>Keep records</b> — print Preview + voucher + Excel. File a nil return even with no sales." },
 ];
 
-const months = ["बैशाख","जेठ","असार","श्रावण","भदौ","असोज","कार्तिक","मंसिर","पुस","माघ","फागुन","चैत"];
+const months = ["श्रावण","भदौ","असोज","कार्तिक","मंसिर","पुस","माघ","फागुन","चैत","बैशाख","जेठ","असार"];
 
 const blanks = [
   ["महिना", "Month"], ["Submission No.", "Submission No."],
@@ -66,7 +66,7 @@ const blanks = [
       <ol class="sheet-steps">
         {steps.map((s, i) => (
           <li data-step-item={i}>
-            <label class="sheet-box"><input type="checkbox" data-step={i} aria-label={`चरण ${i + 1}`} /></label>
+            <span class="sheet-num" aria-hidden="true">{i + 1}</span>
             <div class="sheet-text">
               <span data-en={s.en} set:html={s.ne} />
               {s.href && <a href={s.href} target="_blank" rel="noopener">{s.link}</a>}
@@ -79,22 +79,19 @@ const blanks = [
         <b>“Verify successfully” देखायो तर प्रमाणित भएन?</b> फेरि नतिर्नुहोस्, फेरि पेश नगर्नुहोस्। लगआउट–लगइन गरेर Verified सूचीमा Submission No. ले खोज्नुहोस्।
       </p>
 
-      <div class="sheet-blanks">
-        {blanks.map(([ne, en]) => <span><span data-en={en}>{ne}</span>:</span>)}
-      </div>
 
       <h4 class="sheet-year-title" data-en="Year record — write each month after verifying">वर्ष अभिलेख — प्रमाणीकरणपछि हरेक महिना लेख्नुहोस्</h4>
       <table class="sheet-year">
         <thead>
           <tr>
-            <th data-en="Month">महिना</th><th>Submission No.</th>
+            <th data-en="Month">महिना</th><th data-en="Date">मिति</th><th>Submission No.</th>
             <th data-en="Voucher no.">भौचर नं.</th><th data-en="Fee (Rs)">शुल्क (रु.)</th>
-            <th data-en="Verified ✓">प्रमाणित ✓</th>
+            <th aria-label="Verified">✓</th>
           </tr>
         </thead>
         <tbody>
           {months.map((m) => (
-            <tr><td>{m}</td><td></td><td></td><td></td><td class="sheet-tick"></td></tr>
+            <tr><td>{m}</td><td></td><td></td><td></td><td></td><td class="sheet-tick"></td></tr>
           ))}
         </tbody>
       </table>

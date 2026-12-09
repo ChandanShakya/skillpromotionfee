@@ -15,7 +15,7 @@
   .sheet-head h3 { font-size: 17pt; }
   .sheet-facts strong { font-size: 16pt; }
   .sheet-steps li { padding: 5px 0; }
-  .sheet-box input { width: 8mm; height: 8mm; }
+  .sheet-num { width: 8mm; height: 8mm; }
   .sheet-text a { color: #000; font-size: 9.5pt; }
   .sheet-blanks { margin-top: 6mm; gap: 6mm 8mm; } .sheet-blanks > span { padding-bottom: 12px; }
   .sheet-year-title { margin: 5mm 0 2mm; font-size: 11pt; }

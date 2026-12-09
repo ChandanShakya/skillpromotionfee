@@ -162,6 +162,7 @@ footer { color: var(--muted); margin-top: 44px; border-top: 1px solid var(--line
 .sheet-facts span { font-size: .9rem; color: var(--muted); }
 .sheet-steps { list-style: none; margin: 0; padding: 0; }
 .sheet-steps li { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.sheet-num { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border: 2.5px solid var(--ink); border-radius: 50%; font-weight: 800; font-size: 1.05rem; }
 .sheet-box { flex: none; display: block; padding: 2px; cursor: pointer; }
 .sheet-box input { appearance: none; -webkit-appearance: none; display: block; width: 30px; height: 30px; margin: 0; border: 2.5px solid var(--ink); border-radius: 5px; background: #fff; cursor: pointer; }
 .sheet-box input:checked { background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 80% no-repeat; }
@@ -172,12 +173,15 @@ footer { color: var(--muted); margin-top: 44px; border-top: 1px solid var(--line
 .sheet-blanks > span { border-bottom: 2px solid var(--ink); padding-bottom: 20px; }
 .sheet-head p a { color: var(--muted); }
 .sheet-year-title { margin: 22px 0 8px; font-size: 1.05rem; }
-.sheet-year { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.sheet-year { width: 100%; border-collapse: collapse; font-size: .95rem; table-layout: fixed; }
+.sheet-year th:nth-child(1) { width: 15%; } .sheet-year th:nth-child(2) { width: 16%; }
+.sheet-year th:nth-child(3) { width: 27%; } .sheet-year th:nth-child(4) { width: 18%; }
+.sheet-year th:nth-child(5) { width: 15%; } .sheet-year th:nth-child(6) { width: 9%; text-align: center; font-size: 1.15rem; }
 .sheet-year th, .sheet-year td { border: 1.5px solid var(--ink); padding: 7px 10px; text-align: left; }
 .sheet-year th { background: #f4f4f4; }
 .sheet-year td { height: 26px; }
 .sheet-year td:first-child { font-weight: 700; width: 18%; }
-.sheet-year .sheet-tick { width: 14%; text-align: center; }
+.sheet-year .sheet-tick { width: 9%; text-align: center; font-size: 1.2rem; }
 
 /* ---------- Accessibility ---------- */
 .skip-link { position: absolute; left: 16px; top: -80px; z-index: 50; background: var(--ink); color: #fff; font-weight: 700; padding: 14px 22px; border-radius: 0 0 8px 8px; text-decoration: none; }
