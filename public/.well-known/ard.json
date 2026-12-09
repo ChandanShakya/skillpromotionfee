@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:skillpromotionfee.chandanshakya.com.np:guide:skill-promotion-fee",
+      "displayName": "Skill Promotion Fee Guide Nepal",
+      "type": "text/html",
+      "url": "https://skillpromotionfee.chandanshakya.com.np/",
+      "description": "Free Nepali/English guide for gold and silver sellers in Nepal to file the monthly Skill Promotion Fee (0.5%) with the Inland Revenue Department: buyer Excel builder, voucher payment, submission, and verification steps.",
+      "representativeQueries": [
+        "How do I file Skill Promotion Fee in Nepal?",
+        "सिप प्रवर्द्धन शुल्क कसरी दाखिला गर्ने?",
+        "Skill Promotion Fee verify successfully but not verified fix",
+        "Excel format for Skill Promotion Fee buyer list"
+      ]
+    },
+    {
+      "identifier": "urn:air:skillpromotionfee.chandanshakya.com.np:docs:llms",
+      "displayName": "Skill Promotion Fee Guide (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://skillpromotionfee.chandanshakya.com.np/llms.txt",
+      "description": "Machine-readable summary of the Skill Promotion Fee guide for language models.",
+      "representativeQueries": [
+        "What is the Skill Promotion Fee rate and deadline in Nepal?"
+      ]
+    }
+  ]
+}
