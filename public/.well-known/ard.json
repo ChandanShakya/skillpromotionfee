@@ -16,11 +16,13 @@
     {
       "identifier": "urn:air:skillpromotionfee.chandanshakya.com.np:docs:llms",
       "displayName": "Skill Promotion Fee Guide (llms.txt)",
-      "type": "text/markdown",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://skillpromotionfee.chandanshakya.com.np/llms.txt",
       "description": "Machine-readable summary of the Skill Promotion Fee guide for language models.",
       "representativeQueries": [
-        "What is the Skill Promotion Fee rate and deadline in Nepal?"
+        "What is the Skill Promotion Fee rate and deadline in Nepal?",
+        "सिप प्रवर्द्धन शुल्कको दर र म्याद के हो?",
+        "How to verify Skill Promotion Fee submission?"
       ]
     }
   ]
