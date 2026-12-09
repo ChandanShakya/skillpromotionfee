@@ -1,4 +1,4 @@
-const CACHE = "sip-shulka-v1";
+const CACHE = "sip-shulka-v2";
 const ASSETS = [
   "/", "/logo.svg", "/favicon.svg", "/manifest.webmanifest",
   "/images/skill-promotion-fee/step2-login.jpg",
