@@ -1,5 +1,5 @@
 ---
-const title = "सिप प्रवर्द्धन शुल्क कसरी दाखिला र प्रमाणीकरण गर्ने | Skill Promotion Fee Guide Nepal";
+const title = "सिप प्रवर्द्धन शुल्क (Skill Promotion Fee) — Excel बनाउनुहोस्, दाखिला र प्रमाणीकरण गर्नुहोस् | Nepal";
 const description =
   "सुनचाँदी पसलका लागि: Excel फाइल यहीँ बनाउनुहोस्, IRD भौचर तिर्नुहोस्, मासिक सिप प्रवर्द्धन शुल्क विवरण पेश गर्नुहोस् र प्रमाणीकरण गर्नुहोस्। Create the Excel file, pay, submit and verify the Skill Promotion Fee.";
 const updated = "December 2026";
@@ -22,7 +22,14 @@ const updated = "December 2026";
     <meta property="og:url" content="https://skillpromotionfee.chandanshakya.com.np/" />
     <meta property="og:locale" content="ne_NP" />
     <meta property="og:locale:alternate" content="en_US" />
-    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/logo.svg" />
+    <meta property="og:image" content="https://skillpromotionfee.chandanshakya.com.np/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="सिप प्रवर्द्धन शुल्क मार्गदर्शन — Skill Promotion Fee Guide Nepal" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://skillpromotionfee.chandanshakya.com.np/og-image.png" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -58,7 +65,7 @@ const updated = "December 2026";
   <body>
     <a class="skip-link" href="#main" data-en="Skip to main content">मुख्य सामग्रीमा जानुहोस्</a>
     <nav class="topnav" aria-label="Page navigation / पृष्ठ नेभिगेसन">
-      <a class="brand" href="#main" data-en="Skill Promotion Fee">सिप प्रवर्द्धन शुल्क</a>
+      <a class="brand" href="#main"><img class="brand-logo" src="/logo.svg" alt="" width="34" height="34" /> <span data-en="Skill Promotion Fee">सिप प्रवर्द्धन शुल्क</span></a>
       <div class="nav-links">
         <a href="#excel">Excel</a>
         <a href="#steps" data-en="Steps">चरणहरू</a>
@@ -77,6 +84,7 @@ const updated = "December 2026";
 
     <main class="page" id="main" tabindex="-1">
       <header class="hero">
+        <img class="hero-logo" src="/logo.svg" alt="सिप प्रवर्द्धन शुल्क मार्गदर्शन logo" width="84" height="84" />
         <p class="eyebrow" data-en="IRD Nepal · Monthly filing guide">आन्तरिक राजस्व विभाग · मासिक दाखिला मार्गदर्शन</p>
         <p class="free-badge" data-en="✓ Completely free · No sign-up · Works on mobile">✓ पूर्ण रूपमा निःशुल्क · लगइन चाहिँदैन · मोबाइलमै चल्छ</p>
         <h1><span data-en="Skill Promotion Fee">सिप प्रवर्द्धन शुल्क</span><br /><span class="alt" data-en="सिप प्रवर्द्धन शुल्क">Skill Promotion Fee</span></h1>
@@ -806,7 +814,7 @@ const updated = "December 2026";
       setLang(saved === "en" ? "en" : "ne"); // default Nepali
     </script>
 
-    <style>
+    <style is:global>
       /* Minimal portfolio style: plain, grouped lists, rules instead of cards */
       :root {
         --ink: #111; --muted: #444; --faint: #666; --line: #ddd; --soft: #f7f7f7;
@@ -831,7 +839,9 @@ const updated = "December 2026";
         display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
         font-size: .98rem;
       }
-      .topnav .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+      .topnav .brand { color: var(--ink); font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 9px; }
+      .brand-logo { width: 34px; height: 34px; }
+      .hero-logo { width: 84px; height: 84px; margin-bottom: 14px; }
       .nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
       .nav-actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
       .topnav button {
@@ -870,10 +880,16 @@ const updated = "December 2026";
       .swatch { width: 26px; height: 26px; border-radius: 6px; display: inline-block; vertical-align: middle; }
       .swatch.fillable { background: var(--fill); border: 2px solid var(--fill-line); }
       .swatch.readonly { background: var(--soft); border: 2px solid var(--line); }
-      .table-wrap { margin: 16px 0; overflow-x: auto; }
-      table { border-collapse: collapse; width: 100%; }
+      .table-wrap { margin: 16px 0; }
+      table { border-collapse: collapse; width: 100%; table-layout: fixed; }
       th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: middle; }
-      th { border-bottom: 2px solid var(--ink); font-size: 1.02rem; white-space: nowrap; }
+      th { border-bottom: 2px solid var(--ink); font-size: 1.02rem; }
+      th:nth-child(1), td:nth-child(1) { width: 30%; }
+      th:nth-child(2), td:nth-child(2) { width: 24%; }
+      th:nth-child(3), td:nth-child(3) { width: 24%; }
+      th:nth-child(4), td:nth-child(4) { width: 16%; }
+      th:nth-child(5), td:nth-child(5) { width: 56px; }
+      td input { min-width: 0; }
       .remove { border: 1px solid var(--line); background: #fff; color: var(--danger); width: 48px; height: 48px; border-radius: 6px; font-size: 1.15rem; cursor: pointer; }
       .builder-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
       .btn {
