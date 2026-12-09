@@ -80,7 +80,6 @@ const updated = "December 2026";
       </div>
       <div class="nav-actions">
         <span class="todo-progress" aria-live="polite">✓ <span id="navDone">0</span>/6</span>
-        <button type="button" id="resetTodo" data-en="Clear ticks">टिक मेट्नुहोस्</button>
         <button type="button" id="navClearData" data-en="Clear Excel data">Excel विवरण मेट्नुहोस्</button>
       </div>
       <span class="lang-group" role="group" aria-label="Language / भाषा">
@@ -108,9 +107,13 @@ const updated = "December 2026";
         <div class="hero-cta">
           <a class="btn primary" href="#excel" data-en="Start: create Excel →">सुरु गर्नुहोस्: Excel बनाउनुहोस् →</a>
           <a class="btn" href="#verify-fix" data-en="Verify not working?">Verify भएन?</a>
-          <button type="button" id="installApp" class="btn" hidden data-en="📲 Install app">📲 App install गर्नुहोस्</button>
-          <button type="button" id="readAloud" class="btn" data-en="🔊 Listen to steps">🔊 चरणहरू सुन्नुहोस्</button>
-          <a class="btn" href="#cheatsheet" data-en="🖨 Print checklist">🖨 Checklist छाप्नुहोस्</a>
+          </div>
+        <p class="hero-quiet">
+          <button type="button" id="installApp" class="quiet-link" hidden data-en="📲 Install app">📲 App install</button>
+          <button type="button" id="readAloud" class="quiet-link" data-en="🔊 Listen">🔊 सुन्नुहोस्</button>
+          <a href="#cheatsheet" data-en="🖨 Print checklist">🖨 Checklist छाप्नुहोस्</a>
+        </p>
+        <div hidden>
         </div>
         <nav class="jump" aria-label="Guide sections / मार्गदर्शन खण्डहरू">
           <a href="#excel" data-en="Create Excel">Excel बनाउनुहोस्</a>
@@ -391,6 +394,7 @@ const updated = "December 2026";
       <section class="card" id="cheatsheet" aria-labelledby="cheatsheet-title">
         <h2 id="cheatsheet-title" data-en="One-page checklist (printable A4)">एक पृष्ठको Checklist (A4 मा छाप्न मिल्ने)</h2>
         <p class="small" data-en="Preview below — print it and keep it at the shop counter.">तल preview छ — छापेर पसलको काउन्टरमा राख्नुहोस्।</p>
+        <details class="sheet-details"><summary data-en="Preview the A4 sheet">A4 sheet preview हेर्नुहोस्</summary>
         <div class="sheet" id="printSheet">
           <div class="sheet-head">
             <img src="/logo.svg" alt="" width="44" height="44" />
@@ -413,6 +417,7 @@ const updated = "December 2026";
             <span>भौचर नं.: ____________</span><span>शुल्क रकम: ____________</span>
           </div>
         </div>
+        </details>
         <div class="builder-actions">
           <button type="button" id="printSheetBtn" class="btn primary" data-en="🖨 Print A4 checklist">🖨 A4 Checklist छाप्नुहोस्</button>
         </div>
@@ -1086,6 +1091,13 @@ const updated = "December 2026";
       .hero-cta .btn { display: inline-flex; align-items: center; text-decoration: none; }
       .share-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 18px 0; }
       .share-row a.btn { display: inline-flex; align-items: center; text-decoration: none; }
+      .hero-quiet { display: flex; gap: 18px; flex-wrap: wrap; margin: 2px 0 20px; font-size: 1rem; }
+      .quiet-link { background: none; border: none; padding: 0; font: inherit; color: var(--link, #0645ad); text-decoration: underline; cursor: pointer; }
+      .sheet-details summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
+      section.card { margin-top: 56px; }
+      .share-row { font-size: .95rem; }
+      .share-row .btn { min-height: 40px; padding: 6px 14px; }
+      @media (min-width: 761px) { .jump { display: none; } }
       /* Mobile */
       @media (max-width: 700px) {
         body { font-size: 18.5px; }
