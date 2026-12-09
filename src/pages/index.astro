@@ -80,7 +80,6 @@ const updated = "December 2026";
       </div>
       <div class="nav-actions">
         <span class="todo-progress" aria-live="polite">✓ <span id="navDone">0</span>/6</span>
-        <button type="button" id="navClearData" data-en="Clear Excel data">Excel विवरण मेट्नुहोस्</button>
       </div>
       <span class="lang-group" role="group" aria-label="Language / भाषा">
         <button type="button" id="langNe" class="active" aria-pressed="true">नेपाली</button>
@@ -178,8 +177,8 @@ const updated = "December 2026";
 
         <div class="totals" aria-live="polite">
           <div><small data-en="Buyers">क्रेता संख्या</small><strong id="rowCount">0</strong></div>
-          <div><small data-en="Total taxable value">कुल शुल्क लाग्ने मूल्य</small><strong id="totalValue">Rs 0.00</strong></div>
-          <div class="fee"><small data-en="Fee to pay (0.5%)">तिर्नुपर्ने शुल्क (0.5%)</small><strong id="totalFee">Rs 0.00</strong></div>
+          <div><small data-en="Total taxable value">कुल शुल्क लाग्ने मूल्य</small><strong id="totalValue">Rs 0.00</strong> <button type="button" id="copyTotal" class="copy-btn" data-en="📋 Copy">📋 Copy</button></div>
+          <div class="fee"><small data-en="Fee to pay (0.5%)">तिर्नुपर्ने शुल्क (0.5%)</small><strong id="totalFee">Rs 0.00</strong> <button type="button" id="copyFee" class="copy-btn" data-en="📋 Copy">📋 Copy</button></div>
         </div>
 
         <p id="builderMsg" class="msg" role="alert"></p>
@@ -892,9 +891,15 @@ const updated = "December 2026";
 
       /* ================= PWA install + voice + print ================= */
       let installPrompt = null;
+      const isInstalled = () =>
+        window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+      if (isInstalled()) document.getElementById("installApp").hidden = true;
+      window.addEventListener("appinstalled", () => {
+        document.getElementById("installApp").hidden = true; installPrompt = null;
+      });
       window.addEventListener("beforeinstallprompt", (e) => {
         e.preventDefault(); installPrompt = e;
-        document.getElementById("installApp").hidden = false;
+        if (!isInstalled()) document.getElementById("installApp").hidden = false;
       });
       document.getElementById("installApp")?.addEventListener("click", async () => {
         if (!installPrompt) return;
@@ -907,18 +912,34 @@ const updated = "December 2026";
         window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
       }
       let speaking = false;
+      function pickVoice() {
+        const voices = speechSynthesis.getVoices();
+        const want = lang === "en" ? ["en"] : ["ne", "hi"];
+        for (const w of want) {
+          const v = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(w));
+          if (v) return v;
+        }
+        return voices[0] || null;
+      }
+      if ("speechSynthesis" in window) speechSynthesis.getVoices();
       document.getElementById("readAloud")?.addEventListener("click", (e) => {
-        if (!("speechSynthesis" in window)) return;
-        if (speaking) { speechSynthesis.cancel(); speaking = false; e.currentTarget.textContent = lang === "en" ? "🔊 Listen to steps" : "🔊 चरणहरू सुन्नुहोस्"; return; }
-        const text = [...document.querySelectorAll(".todo-list li a")].map((a, i) => (i + 1) + ". " + a.textContent).join(". ");
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = lang === "en" ? "en-US" : "ne-NP";
-        u.rate = 0.92;
-        u.onend = () => { speaking = false; e.currentTarget.textContent = lang === "en" ? "🔊 Listen to steps" : "🔊 चरणहरू सुन्नुहोस्"; };
+        const btn = e.currentTarget;
+        if (!("speechSynthesis" in window)) { btn.textContent = "🔇"; return; }
+        if (speaking) { speechSynthesis.cancel(); speaking = false; btn.textContent = lang === "en" ? "🔊 Listen" : "🔊 सुन्नुहोस्"; return; }
+        const lines = [...document.querySelectorAll(".todo-list li a")].map((a, i) => (i + 1) + ". " + a.textContent.trim());
         speechSynthesis.cancel();
-        speechSynthesis.speak(u);
+        const voice = pickVoice();
+        lines.forEach((line, i) => {
+          const u = new SpeechSynthesisUtterance(line);
+          if (voice) { u.voice = voice; u.lang = voice.lang; }
+          else u.lang = lang === "en" ? "en-US" : "ne-NP";
+          u.rate = 0.92;
+          if (i === lines.length - 1) u.onend = () => { speaking = false; btn.textContent = lang === "en" ? "🔊 Listen" : "🔊 सुन्नुहोस्"; };
+          speechSynthesis.speak(u);
+        });
+        speechSynthesis.resume();
         speaking = true;
-        e.currentTarget.textContent = lang === "en" ? "⏹ Stop" : "⏹ रोक्नुहोस्";
+        btn.textContent = lang === "en" ? "⏹ Stop" : "⏹ रोक्नुहोस्";
       });
       document.getElementById("printSheetBtn")?.addEventListener("click", () => window.print());
 
@@ -1098,6 +1119,29 @@ const updated = "December 2026";
       .share-row { font-size: .95rem; }
       .share-row .btn { min-height: 40px; padding: 6px 14px; }
       @media (min-width: 761px) { .jump { display: none; } }
+      /* Redesign v2 — minimal, full-width, calm */
+      .page { max-width: 1120px; margin: 0 auto; padding: 0 24px 80px; }
+      .hero { padding: 56px 0 8px; }
+      .hero-logo { width: 72px; height: 72px; }
+      h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: -.01em; }
+      .lede { max-width: 42rem; font-size: 1.25rem; }
+      section.card, #steps { border: none; background: none; padding: 0; margin-top: 72px; }
+      section.card > h2, .section-head h2 { font-size: 1.9rem; border-top: 2px solid var(--ink); padding-top: 18px; }
+      .builder { background: #fafafa; border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+      .copy-btn { font: inherit; font-size: .9rem; font-weight: 700; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; cursor: pointer; vertical-align: middle; }
+      .copy-btn:hover { border-color: var(--ink); }
+      .btn { border-radius: 999px; }
+      .btn.primary.big { width: auto; padding: 16px 34px; font-size: 1.15rem; }
+      @media (min-width: 900px) {
+        ol.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; align-items: start; }
+        .faq-grid, .rules-grid { columns: 2; column-gap: 48px; }
+      }
+      @media (max-width: 760px) {
+        .page { padding: 0 18px 64px; }
+        .hero { padding-top: 36px; }
+        .builder { padding: 20px 16px; border-radius: 12px; }
+        section.card, #steps { margin-top: 52px; }
+      }
       /* Mobile */
       @media (max-width: 700px) {
         body { font-size: 18.5px; }
