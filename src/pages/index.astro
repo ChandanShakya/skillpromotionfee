@@ -23,6 +23,9 @@ const updated = "December 2026";
     <meta property="og:locale" content="ne_NP" />
     <meta property="og:locale:alternate" content="en_US" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <link rel="apple-touch-icon" href="/logo.svg" />
     <meta property="og:image" content="https://skillpromotionfee.chandanshakya.com.np/og-image.svg" />
     <meta property="og:image:width" content="1200" />
@@ -103,6 +106,9 @@ const updated = "December 2026";
         <div class="hero-cta">
           <a class="btn primary" href="#excel" data-en="Start: create Excel →">सुरु गर्नुहोस्: Excel बनाउनुहोस् →</a>
           <a class="btn" href="#verify-fix" data-en="Verify not working?">Verify भएन?</a>
+          <button type="button" id="installApp" class="btn" hidden data-en="📲 Install app">📲 App install गर्नुहोस्</button>
+          <button type="button" id="readAloud" class="btn" data-en="🔊 Listen to steps">🔊 चरणहरू सुन्नुहोस्</button>
+          <a class="btn" href="#cheatsheet" data-en="🖨 Print checklist">🖨 Checklist छाप्नुहोस्</a>
         </div>
         <nav class="jump" aria-label="Guide sections / मार्गदर्शन खण्डहरू">
           <a href="#excel" data-en="Create Excel">Excel बनाउनुहोस्</a>
@@ -378,6 +384,36 @@ const updated = "December 2026";
           <li data-en="Issue invoices in the Annex-1 format, display the Annex-4 notice board in the shop, and use an office-stamped Annex-2 challan when sending gold/silver to a craftsman (craftsman must have a PAN).">अनुसूची-१ ढाँचामा बीजक दिनुहोस्, पसलमा अनुसूची-४ सूचना पाटी राख्नुहोस्, कालिगडकहाँ सुनचाँदी पठाउँदा कार्यालयको छाप लागेको अनुसूची-२ चलान प्रयोग गर्नुहोस् (कालिगडको PAN अनिवार्य)।</li>
           <li data-en="Buying old gold/silver from the public: keep a copy of their ID and proof of purchase.">सर्वसाधारणबाट पुरानो सुनचाँदी किन्दा परिचयपत्रको प्रतिलिपि र खरिद प्रमाण राख्नुहोस्।</li>
         </ul>
+      </section>
+
+      <section class="card" id="cheatsheet" aria-labelledby="cheatsheet-title">
+        <h2 id="cheatsheet-title" data-en="One-page checklist (printable A4)">एक पृष्ठको Checklist (A4 मा छाप्न मिल्ने)</h2>
+        <p class="small" data-en="Preview below — print it and keep it at the shop counter.">तल preview छ — छापेर पसलको काउन्टरमा राख्नुहोस्।</p>
+        <div class="sheet" id="printSheet">
+          <div class="sheet-head">
+            <img src="/logo.svg" alt="" width="44" height="44" />
+            <div>
+              <strong>सिप प्रवर्द्धन शुल्क — मासिक Checklist</strong>
+              <span>Skill Promotion Fee · दर 0.5% · अर्को महिनाको २५ गतेभित्र · skillpromotionfee.chandanshakya.com.np</span>
+            </div>
+          </div>
+          <ol class="sheet-steps">
+            <li><b>Excel बनाउनुहोस्</b> — क्रेताको नाम, PAN (भएमा), ठेगाना, शुल्क लाग्ने मूल्य। जम्मा × 0.5% = शुल्क।</li>
+            <li><b>भौचर तिर्नुहोस्</b> — पुरानो पोर्टल → Payment Voucher → Skill Promotion Fee → शुल्क रकम तिर्नुहोस्।</li>
+            <li><b>विवरण दर्ता</b> — नयाँ पोर्टल → Skill Promotion Fee Entry → महिना + जम्मा मूल्य → Excel load → Next।</li>
+            <li><b>भौचर थप्नुहोस्</b> — Add Voucher → Save → पछाडि गएर Submit। Submission No. तल लेख्नुहोस्।</li>
+            <li><b>प्रमाणीकरण</b> — Services → Submission Verification → Verify → <b>Verified सूचीमा</b> देखिएको निश्चित गर्नुहोस्।</li>
+            <li><b>अभिलेख</b> — Preview + भौचर + Excel छापेर/राख्नुहोस्। बिक्री नभए पनि शून्य विवरण पेश गर्नुहोस्।</li>
+          </ol>
+          <p class="sheet-warn"><b>Verify successfully देखायो तर प्रमाणित भएन?</b> फेरि नतिर्नुहोस्। लगआउट–लगइन गरेर Verified सूचीमा Submission No. खोज्नुहोस्।</p>
+          <div class="sheet-blanks">
+            <span>महिना: ____________</span><span>Submission No.: ____________</span>
+            <span>भौचर नं.: ____________</span><span>शुल्क रकम: ____________</span>
+          </div>
+        </div>
+        <div class="builder-actions">
+          <button type="button" id="printSheetBtn" class="btn primary" data-en="🖨 Print A4 checklist">🖨 A4 Checklist छाप्नुहोस्</button>
+        </div>
       </section>
       <footer>
         <p>
@@ -847,6 +883,38 @@ const updated = "December 2026";
       } catch (e) {}
       renderTodo();
 
+      /* ================= PWA install + voice + print ================= */
+      let installPrompt = null;
+      window.addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault(); installPrompt = e;
+        document.getElementById("installApp").hidden = false;
+      });
+      document.getElementById("installApp").addEventListener("click", async () => {
+        if (!installPrompt) return;
+        installPrompt.prompt();
+        await installPrompt.userChoice;
+        installPrompt = null;
+        document.getElementById("installApp").hidden = true;
+      });
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+      }
+      let speaking = false;
+      document.getElementById("readAloud").addEventListener("click", (e) => {
+        if (!("speechSynthesis" in window)) return;
+        if (speaking) { speechSynthesis.cancel(); speaking = false; e.currentTarget.textContent = lang === "en" ? "🔊 Listen to steps" : "🔊 चरणहरू सुन्नुहोस्"; return; }
+        const text = [...document.querySelectorAll(".todo-list li a")].map((a, i) => (i + 1) + ". " + a.textContent).join(". ");
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = lang === "en" ? "en-US" : "ne-NP";
+        u.rate = 0.92;
+        u.onend = () => { speaking = false; e.currentTarget.textContent = lang === "en" ? "🔊 Listen to steps" : "🔊 चरणहरू सुन्नुहोस्"; };
+        speechSynthesis.cancel();
+        speechSynthesis.speak(u);
+        speaking = true;
+        e.currentTarget.textContent = lang === "en" ? "⏹ Stop" : "⏹ रोक्नुहोस्";
+      });
+      document.getElementById("printSheetBtn").addEventListener("click", () => window.print());
+
       /* ================= Init (restore device-saved data) ================= */
       let restored = false;
       try {
@@ -1044,7 +1112,18 @@ const updated = "December 2026";
         #buyerTable td[data-label]::before { content: attr(data-label); display: block; font-weight: 700; margin-bottom: 6px; }
         #buyerTable td:last-child { text-align: right; padding-top: 10px; }
       }
+      .sheet { border: 2px solid var(--ink); border-radius: 8px; padding: 22px; margin: 16px 0; background: #fff; }
+      .sheet-head { display: flex; gap: 14px; align-items: center; border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
+      .sheet-head strong { display: block; font-size: 1.3rem; line-height: 1.4; }
+      .sheet-head span { color: var(--muted); font-size: .95rem; }
+      .sheet-steps { margin: 14px 0; padding-left: 1.5rem; display: grid; gap: 10px; }
+      .sheet-warn { border-left: 4px solid var(--gold); background: #fffaf0; padding: 10px 14px; }
+      .sheet-blanks { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; font-weight: 700; }
       @media print {
+        @page { size: A4; margin: 12mm; }
+        body * { visibility: hidden; }
+        #printSheet, #printSheet * { visibility: visible; }
+        #printSheet { position: absolute; inset: 0 auto auto 0; width: 100%; border: none; font-size: 13pt; }
         .jump, .topnav, .builder, .check input, .todo-box button { display: none; }
         body { font-size: 14pt; }
         .step, .shot { break-inside: avoid; }
