@@ -10,19 +10,19 @@ const SITE = "skillpromotionfee.chandanshakya.com.np";
 const steps = [
   { ne: "<b>Excel बनाउनुहोस्</b> — क्रेताको नाम, PAN (भएमा), ठेगाना, शुल्क लाग्ने मूल्य। जम्मा × 0.5% = शुल्क।",
     en: "<b>Make the Excel</b> — buyer name, PAN (if any), address, taxable value. Total × 0.5% = fee.",
-    href: `https://${SITE}/#excel`, link: SITE },
+    href: `https://${SITE}/#excel`, link: `https://${SITE}/#excel` },
   { ne: "<b>भौचर तिर्नुहोस्</b> — General → TaxPayer Login → Payment Voucher → शीर्षक 11413 → शुल्क रकम।",
     en: "<b>Pay the voucher</b> — General → TaxPayer Login → Payment Voucher → heading 11413 → fee amount.",
-    href: "https://taxpayerportal.ird.gov.np/taxpayer/app.html", link: "taxpayerportal.ird.gov.np" },
+    href: "https://taxpayerportal.ird.gov.np/taxpayer/app.html", link: "https://taxpayerportal.ird.gov.np/taxpayer/app.html" },
   { ne: "<b>विवरण दर्ता</b> — Skill Promotion Fee Entry → Register → महिना + जम्मा मूल्य → Load Excel → Next।",
     en: "<b>Register</b> — Skill Promotion Fee Entry → Register → month + total → Load Excel → Next.",
-    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "taxpayerportalb.ird.gov.np" },
+    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main" },
   { ne: "<b>भौचर थपेर Submit</b> — Add Voucher → Save → पछाडि गएर Submit। Submission No. तल लेख्नुहोस्।",
     en: "<b>Add voucher, Submit</b> — Add Voucher → Save → go back → Submit. Write the Submission No. below.",
-    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "taxpayerportalb.ird.gov.np" },
+    href: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main", link: "https://taxpayerportalb.ird.gov.np/servicefee/SkillPromotion/skill-promotion-fee-main" },
   { ne: "<b>प्रमाणीकरण</b> — Services → Submission Verification → Verify → <b>Verified सूचीमा</b> देखिएको जाँच्नुहोस्।",
     en: "<b>Verify</b> — Services → Submission Verification → Verify → check it is in the <b>Verified list</b>.",
-    href: "https://taxpayerportalb.ird.gov.np/general/Verification", link: "taxpayerportalb.ird.gov.np/general/Verification" },
+    href: "https://taxpayerportalb.ird.gov.np/general/Verification", link: "https://taxpayerportalb.ird.gov.np/general/Verification" },
   { ne: "<b>अभिलेख</b> — Preview + भौचर + Excel छापेर राख्नुहोस्। बिक्री नभए पनि शून्य विवरण पेश गर्नुहोस्।",
     en: "<b>Keep records</b> — print Preview + voucher + Excel. File a nil return even with no sales." },
 ];
@@ -43,6 +43,7 @@ const blanks = [
 
   <div class="builder-actions">
     <button type="button" id="printSheetBtn" class="btn primary" data-en="🖨 Print A4 checklist">🖨 A4 Checklist छाप्नुहोस्</button>
+    <span class="small" data-en="Printing works best in the Firefox browser.">छाप्नका लागि Firefox ब्राउजर सबैभन्दा राम्रो।</span>
   </div>
 
   <details class="sheet-details" open>
@@ -53,7 +54,7 @@ const blanks = [
         <img src="/logo.svg" alt="" width="48" height="48" />
         <div>
           <h3 data-en="Skill Promotion Fee — monthly checklist">सिप प्रवर्द्धन शुल्क — मासिक Checklist</h3>
-          <p><a href={`https://${SITE}/`}>{SITE}</a></p>
+          <p><a href={`https://${SITE}/`}>https://{SITE}/</a></p>
         </div>
       </header>
 
@@ -95,6 +96,7 @@ const blanks = [
           ))}
         </tbody>
       </table>
+      <p class="sheet-foot" data-en="Tip: use the Firefox browser for filing and printing — it works most reliably with the IRD portal.">सुझाव: दाखिला र छपाइका लागि Firefox ब्राउजर प्रयोग गर्नुहोस् — IRD पोर्टलसँग सबैभन्दा भरपर्दो चल्छ।</p>
     </article>
   </details>
 </section>

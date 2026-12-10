@@ -243,3 +243,4 @@ td input:focus-visible, .month input:focus-visible { outline-offset: 0; }
   #buyerTable td[data-label]::before { content: attr(data-label); display: block; font-weight: 700; margin-bottom: 6px; }
   #buyerTable td:last-child { text-align: right; padding-top: 10px; }
 }
+.sheet-foot { margin: 12px 0 0; color: var(--muted); font-size: .95rem; }
